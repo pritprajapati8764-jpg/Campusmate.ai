@@ -1,0 +1,527 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Owner Admin Console — CampusMate AI</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="e2d7ec1c20c99b35===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'success': '#15803D',
+        'on-success': '#FFFFFF',
+        'success-container': '#DCFCE7',
+        'on-success-container': '#14532D',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FEF3C7',
+        'on-warning-container': '#78350F',
+        'primary-90': '#DBE1FF',
+        'primary-95': '#EEF0FF',
+        'secondary-90': '#EADDFF',
+        'secondary-95': '#F7EDFF',
+        'light-primary': '#004AC6',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#2563EB',
+        'light-on-primary-container': '#FFFFFF',
+        'light-secondary': '#712AE2',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#8A4CFC',
+        'light-on-secondary-container': '#FFFFFF',
+        'light-tertiary': '#943700',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#BC4800',
+        'light-on-tertiary-container': '#FFEDE6',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FAF8FF',
+        'light-on-background': '#191B23',
+        'light-surface': '#FAF8FF',
+        'light-surface-dim': '#D9D9E5',
+        'light-surface-bright': '#FAF8FF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F3F3FE',
+        'light-surface-container': '#EDEDF9',
+        'light-surface-container-high': '#E7E7F3',
+        'light-surface-container-highest': '#E1E2ED',
+        'light-on-surface': '#191B23',
+        'light-surface-variant': '#DFE1F4',
+        'light-on-surface-variant': '#434655',
+        'light-outline': '#737686',
+        'light-outline-variant': '#C3C6D7',
+        'light-inverse-surface': '#2E3039',
+        'light-inverse-on-surface': '#F0F0FB',
+        'light-inverse-primary': '#B4C5FF',
+        'dark-primary': '#B4C5FF',
+        'dark-on-primary': '#002A78',
+        'dark-primary-container': '#2563EB',
+        'dark-on-primary-container': '#EEEFFF',
+        'dark-secondary': '#D2BBFF',
+        'dark-on-secondary': '#3F008E',
+        'dark-secondary-container': '#6001D1',
+        'dark-on-secondary-container': '#C9AEFF',
+        'dark-tertiary': '#FFB596',
+        'dark-on-tertiary': '#581E00',
+        'dark-tertiary-container': '#BC4800',
+        'dark-on-tertiary-container': '#FFEDE6',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#11131B',
+        'dark-on-background': '#E1E2ED',
+        'dark-surface': '#11131B',
+        'dark-surface-dim': '#11131B',
+        'dark-surface-bright': '#373942',
+        'dark-surface-container-lowest': '#0C0E16',
+        'dark-surface-container-low': '#191B23',
+        'dark-surface-container': '#1D1F27',
+        'dark-surface-container-high': '#282A32',
+        'dark-surface-container-highest': '#32343D',
+        'dark-on-surface': '#E1E2ED',
+        'dark-surface-variant': '#434655',
+        'dark-on-surface-variant': '#C3C6D7',
+        'dark-outline': '#8D90A0',
+        'dark-outline-variant': '#434655',
+        'dark-inverse-surface': '#E1E2ED',
+        'dark-inverse-on-surface': '#2E3039',
+        'dark-inverse-primary': '#0053DB',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '20px',
+        'section': '24px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Red Hat Text"', 'sans-serif'],
+        'headline': ['"Red Hat Text"', 'sans-serif'],
+        'title': ['"Red Hat Text"', 'sans-serif'],
+        'body': ['"Radio Canada Big"', 'sans-serif'],
+        'label': ['"Radio Canada Big"', 'sans-serif'],
+        'mono': ['"Fira Code"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['24px', { lineHeight: '30px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['20px', { lineHeight: '26px', letterSpacing: '-0.15px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '21px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '240ms',
+        'surface-exit': '160ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@500&amp;family=Radio+Canada+Big:wght@400;500;600;700&amp;family=Red+Hat+Text:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block; width: 1em; height: 1em; line-height: 1 !important;
+      box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle;
+    }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-screen max-w-[430px] mx-auto bg-light-surface flex flex-col pb-12">
+
+    <!-- Owner Contextual Header -->
+    <header class="sticky top-0 z-30 bg-light-surface border-b border-light-outline-variant px-page-margin py-gutter-md flex items-center justify-between gap-gutter-md">
+      <div class="flex items-center gap-gutter-sm">
+        <div class="w-9 h-9 rounded-md bg-light-secondary text-light-on-secondary flex items-center justify-center">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">admin_panel_settings</span>
+        </div>
+        <div>
+          <span class="font-headline text-title-md text-light-on-surface block" data-design-text-token="title-md">Owner Console</span>
+          <span class="font-body text-label-sm text-light-secondary block" data-design-text-token="label-sm">CampusMate AI · Admin</span>
+        </div>
+      </div>
+
+      <a href="../home-dashboard/HomeDashboard.html" class="inline-flex items-center gap-gutter-xs min-h-[36px] px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-low border border-light-outline-variant text-light-on-surface hover:bg-primary-95 hover:text-light-primary transition-colors duration-state-change">
+        <span class="material-symbols-outlined text-[16px]" aria-hidden="true">open_in_new</span>
+        <span class="font-body text-label-md" data-design-text-token="label-md">Student App</span>
+      </a>
+    </header>
+
+    <!-- Main Owner Console Content -->
+    <main class="flex-1 px-page-margin pt-gutter-lg flex flex-col gap-section">
+
+      <!-- App Overview Metrics -->
+      <section class="flex flex-col gap-gutter-md">
+        <div>
+          <h1 class="font-headline text-headline-lg text-light-on-surface" data-design-text-token="headline-lg">App Overview</h1>
+          <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Live snapshot of students, Pro access, and daily AI usage</p>
+        </div>
+
+        <div class="grid grid-cols-2 gap-gutter-md items-stretch">
+          <article class="h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-md flex flex-col justify-between gap-gutter-xs">
+            <span class="font-body text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">TOTAL STUDENTS</span>
+            <span class="font-mono text-headline-md text-light-on-surface tabular-nums" data-design-text-token="headline-md">1,420</span>
+            <span class="font-body text-body-sm text-success" data-design-text-token="body-sm">+48 this week</span>
+          </article>
+
+          <article class="h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-md flex flex-col justify-between gap-gutter-xs">
+            <span class="font-body text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">ACTIVE PRO USERS</span>
+            <span class="font-mono text-headline-md text-light-secondary tabular-nums" data-design-text-token="headline-md">218</span>
+            <span class="font-body text-body-sm text-light-on-surface-variant tabular-nums" data-design-text-token="body-sm">15.3% conversion</span>
+          </article>
+
+          <article class="h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-md flex flex-col justify-between gap-gutter-xs">
+            <span class="font-body text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">OWNER PASSES</span>
+            <span id="metric-owner-passes" class="font-mono text-headline-md text-light-primary tabular-nums" data-design-text-token="headline-md">2</span>
+            <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Free Pro invites</span>
+          </article>
+
+          <article class="h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-md flex flex-col justify-between gap-gutter-xs">
+            <span class="font-body text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">AI NOTES TODAY</span>
+            <span class="font-mono text-headline-md text-light-on-surface tabular-nums" data-design-text-token="headline-md">894</span>
+            <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">PDF &amp; photo scans</span>
+          </article>
+        </div>
+      </section>
+
+      <!-- Owner Pro Access Code Manager -->
+      <section class="flex flex-col gap-gutter-md">
+        <div class="flex items-center justify-between gap-gutter-sm">
+          <div>
+            <h2 class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">Owner Pro Access Codes</h2>
+            <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Create or revoke codes that grant free CampusMate Pro</p>
+          </div>
+          <button type="button" onclick="generateRandomCode()" class="min-h-[36px] px-gutter-md py-gutter-xs rounded-md bg-light-secondary text-light-on-secondary hover:bg-light-secondary-container font-body text-label-md shrink-0 transition-colors duration-state-change" data-design-text-token="label-md">+ Generate</button>
+        </div>
+
+        <form onsubmit="addCustomCode(event)" class="flex items-center gap-gutter-sm">
+          <input id="new-code-input" type="text" placeholder="Custom code (e.g. NIT-CSE-FREE)" aria-label="Custom owner code" class="flex-1 min-h-[44px] px-gutter-md rounded-md bg-light-surface-container-lowest border border-light-outline-variant font-mono text-body-md text-light-on-surface placeholder:text-light-on-surface-variant focus:border-light-primary focus:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+          <button type="submit" class="min-h-[44px] px-gutter-lg rounded-md bg-light-primary text-light-on-primary hover:bg-light-primary-container font-body text-label-lg shrink-0 transition-colors duration-state-change" data-design-text-token="label-lg">Create</button>
+        </form>
+
+        <div id="codes-list" class="flex flex-col gap-gutter-sm">
+          <!-- Rendered by JS -->
+        </div>
+      </section>
+
+      <!-- Student Credentials, Password Recovery & Plan Override -->
+      <section class="flex flex-col gap-gutter-md">
+        <div class="flex items-center justify-between gap-gutter-sm">
+          <div>
+            <h2 class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">Student Accounts &amp; Recovery</h2>
+            <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">View User IDs, reset forgotten passwords, or grant Pro</p>
+          </div>
+        </div>
+
+        <div class="relative flex items-center">
+          <span aria-hidden="true" class="material-symbols-outlined text-light-on-surface-variant text-[20px] absolute left-3 pointer-events-none">search</span>
+          <input id="student-search" type="search" oninput="renderStudents()" placeholder="Search by User ID, name, or email..." aria-label="Search student accounts" class="w-full min-h-[44px] pl-10 pr-gutter-md py-gutter-sm rounded-md bg-light-surface-container-lowest border border-light-outline-variant text-body-md text-light-on-surface placeholder:text-light-on-surface-variant focus:border-light-secondary focus:outline-none focus-visible:ring-2 focus-visible:ring-light-secondary">
+        </div>
+
+        <div id="students-list" class="flex flex-col gap-gutter-sm">
+          <!-- Rendered by JS -->
+        </div>
+      </section>
+
+      <!-- App Feature & Limit Controls -->
+      <section class="flex flex-col gap-gutter-md">
+        <h2 class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">App Controls</h2>
+
+        <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-lg flex flex-col gap-gutter-md">
+          <!-- Free Upload Limit Stepper -->
+          <div class="flex items-center justify-between gap-gutter-md pb-gutter-md border-b border-light-outline-variant">
+            <div>
+              <h3 class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">Free Daily Upload Limit</h3>
+              <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Max PDFs/photos per day on Free Plan</p>
+            </div>
+            <div class="flex items-center gap-gutter-xs">
+              <button type="button" onclick="adjustLimit(-1)" aria-label="Decrease limit" class="w-9 h-9 rounded-md bg-light-surface-container-low border border-light-outline-variant text-light-on-surface flex items-center justify-center font-mono text-title-md">-</button>
+              <span id="free-limit-val" class="w-8 text-center font-mono text-title-md text-light-primary tabular-nums" data-design-text-token="title-md">3</span>
+              <button type="button" onclick="adjustLimit(1)" aria-label="Increase limit" class="w-9 h-9 rounded-md bg-light-surface-container-low border border-light-outline-variant text-light-on-surface flex items-center justify-center font-mono text-title-md">+</button>
+            </div>
+          </div>
+
+          <!-- Feature Toggles -->
+          <label class="flex items-center justify-between gap-gutter-md cursor-pointer">
+            <div>
+              <span class="font-headline text-title-md text-light-on-surface block" data-design-text-token="title-md">Handwritten Note OCR</span>
+              <span class="font-body text-body-sm text-light-on-surface-variant block" data-design-text-token="body-sm">Enable notebook photo scanning</span>
+            </div>
+            <input type="checkbox" id="toggle-ocr" checked onchange="saveSettings()" class="w-5 h-5 rounded-sm text-light-primary border-light-outline-variant focus:ring-light-primary">
+          </label>
+
+          <label class="flex items-center justify-between gap-gutter-md cursor-pointer">
+            <div>
+              <span class="font-headline text-title-md text-light-on-surface block" data-design-text-token="title-md">Beginner Analogy Mode</span>
+              <span class="font-body text-body-sm text-light-on-surface-variant block" data-design-text-token="body-sm">Default to plain-English explanations</span>
+            </div>
+            <input type="checkbox" id="toggle-beginner" checked onchange="saveSettings()" class="w-5 h-5 rounded-sm text-light-primary border-light-outline-variant focus:ring-light-primary">
+          </label>
+        </article>
+      </section>
+
+    </main>
+
+  </div>
+
+  <script>
+    const ADMIN_KEY = 'campusmate_admin_v1';
+    const USERS_KEY = 'campusmate_users_v1';
+    const PRO_FEATURES = [
+      { key: 'flashcards', label: 'Flashcards' },
+      { key: 'mock_tests', label: 'Mock Tests' },
+      { key: 'cgpa', label: 'CGPA Predictor' },
+      { key: 'ai_teacher', label: 'AI Teacher' },
+      { key: 'pdf_prep', label: 'PDF Exam Prep' },
+      { key: 'unlimited', label: 'Unlimited Scans' }
+    ];
+    let revealedPasswords = {};
+
+    let adminState = {
+      codes: [
+        { code: 'CAMPUS-OWNER-2026', active: true, uses: 14 },
+        { code: 'CM-PRO-FREE', active: true, uses: 6 }
+      ],
+      students: [
+        { id: 'CM-1042', name: 'Aarav Sharma', email: 'aarav.cse@college.edu.in', password: 'Aarav@2026', college: 'NIT Trichy · Sem 1', pro: false, allowedFeatures: ['flashcards', 'cgpa'] },
+        { id: 'CM-1089', name: 'Priya Nair', email: 'priya.ece@vit.ac.in', password: 'Priya#991', college: 'VIT Vellore · Sem 1', pro: true, allowedFeatures: ['flashcards', 'mock_tests', 'cgpa', 'ai_teacher', 'pdf_prep', 'unlimited'] },
+        { id: 'CM-1124', name: 'Rohan Kulkarni', email: 'rohan.it@coep.ac.in', password: 'Rohan$108', college: 'COEP Pune · Sem 1', pro: false, allowedFeatures: [] }
+      ],
+      freeLimit: 3,
+      ocrEnabled: true,
+      beginnerMode: true
+    };
+
+    function loadAdmin() {
+      try {
+        const raw = localStorage.getItem(ADMIN_KEY);
+        if (raw) {
+          adminState = Object.assign(adminState, JSON.parse(raw));
+        }
+        const usersRaw = localStorage.getItem(USERS_KEY);
+        if (usersRaw) {
+          const synced = JSON.parse(usersRaw);
+          if (Array.isArray(synced) && synced.length) {
+            synced.forEach((u) => {
+              if (!adminState.students.some((s) => s.email === u.email)) {
+                adminState.students.unshift(u);
+              }
+            });
+          }
+        }
+      } catch (e) {}
+      renderAll();
+    }
+
+    function persistAdmin() {
+      try {
+        localStorage.setItem(ADMIN_KEY, JSON.stringify(adminState));
+        localStorage.setItem(USERS_KEY, JSON.stringify(adminState.students));
+      } catch (e) {}
+    }
+
+    function renderAll() {
+      renderCodes();
+      renderStudents();
+      document.getElementById('free-limit-val').textContent = adminState.freeLimit;
+      document.getElementById('toggle-ocr').checked = !!adminState.ocrEnabled;
+      document.getElementById('toggle-beginner').checked = !!adminState.beginnerMode;
+      const activePasses = adminState.codes.filter((c) => c.active).length;
+      document.getElementById('metric-owner-passes').textContent = activePasses;
+    }
+
+    function renderCodes() {
+      const list = document.getElementById('codes-list');
+      list.innerHTML = '';
+      adminState.codes.forEach((item, idx) => {
+        const card = document.createElement('article');
+        card.className = 'bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-md flex items-center justify-between gap-gutter-sm';
+        card.innerHTML = `
+          <div class="min-w-0">
+            <div class="flex items-center gap-gutter-xs">
+              <span class="font-mono text-title-md text-light-on-surface">${item.code}</span>
+              <span class="px-gutter-sm py-gutter-xs rounded-full font-body text-label-sm ${item.active ? 'bg-success-container text-on-success-container' : 'bg-light-error-container text-light-on-error-container'}">${item.active ? 'Active' : 'Revoked'}</span>
+            </div>
+            <span class="font-body text-body-sm text-light-on-surface-variant tabular-nums">${item.uses} redemptions</span>
+          </div>
+          <button type="button" onclick="toggleCode(${idx})" class="min-h-[36px] px-gutter-md py-gutter-xs rounded-md border border-light-outline-variant bg-light-surface-container-low text-light-on-surface font-body text-label-md shrink-0">
+            ${item.active ? 'Revoke' : 'Restore'}
+          </button>
+        `;
+        list.appendChild(card);
+      });
+    }
+
+    function renderStudents() {
+      const list = document.getElementById('students-list');
+      const query = (document.getElementById('student-search')?.value || '').trim().toLowerCase();
+      list.innerHTML = '';
+
+      adminState.students.forEach((st, idx) => {
+        const hay = `${st.id} ${st.name} ${st.email} ${st.college}`.toLowerCase();
+        if (query && !hay.includes(query)) return;
+
+        const allowed = Array.isArray(st.allowedFeatures) ? st.allowedFeatures : [];
+        const isShown = !!revealedPasswords[st.id];
+        const featureChips = PRO_FEATURES.map((f) => {
+          const active = allowed.includes(f.key);
+          return `<button type="button" onclick="toggleUserFeature(${idx}, '${f.key}')" aria-pressed="${active}" class="px-gutter-sm py-gutter-xs rounded-full font-body text-label-sm border transition-colors duration-state-change ${active ? 'bg-secondary-95 text-light-secondary border-light-secondary' : 'bg-light-surface-container-lowest text-light-on-surface-variant border-light-outline-variant'}">${active ? '✓ ' : '+ '}${f.label}</button>`;
+        }).join('');
+
+        const row = document.createElement('article');
+        row.className = 'bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-md flex flex-col gap-gutter-sm';
+        row.innerHTML = `
+          <div class="flex items-start justify-between gap-gutter-sm">
+            <div class="min-w-0">
+              <div class="flex items-center gap-gutter-xs">
+                <h3 class="font-headline text-title-md text-light-on-surface">${st.name}</h3>
+                <span class="font-mono text-label-sm text-light-primary bg-primary-95 px-gutter-xs py-gutter-xs rounded-sm">${st.id}</span>
+              </div>
+              <p class="font-body text-body-sm text-light-on-surface-variant">${st.college}</p>
+            </div>
+            <button type="button" onclick="toggleStudentPro(${idx})" class="min-h-[36px] px-gutter-md py-gutter-xs rounded-full font-body text-label-md shrink-0 ${st.pro ? 'bg-light-secondary text-light-on-secondary' : 'bg-light-surface-container-low text-light-on-surface border border-light-outline-variant'}">
+              ${st.pro ? 'All Pro' : 'Grant All Pro'}
+            </button>
+          </div>
+
+          <div class="p-gutter-sm rounded-md bg-light-surface-container-low flex flex-col gap-gutter-xs">
+            <div class="flex items-center justify-between gap-gutter-xs">
+              <span class="font-body text-label-sm text-light-on-surface-variant">ID / Email:</span>
+              <span class="font-mono text-body-sm text-light-on-surface">${st.email}</span>
+            </div>
+            <div class="flex items-center justify-between gap-gutter-xs">
+              <span class="font-body text-label-sm text-light-on-surface-variant">Password:</span>
+              <span class="font-mono text-body-sm text-light-on-surface">${isShown ? (st.password || 'Not set') : '••••••••'}</span>
+            </div>
+          </div>
+
+          <div class="flex flex-col gap-gutter-xs">
+            <span class="font-body text-label-sm text-light-on-surface-variant">Allowed Features (${allowed.length}/${PRO_FEATURES.length}):</span>
+            <div class="flex flex-wrap gap-gutter-xs">${featureChips}</div>
+          </div>
+
+          <div class="grid grid-cols-2 gap-gutter-xs">
+            <button type="button" onclick="toggleRevealPassword('${st.id}')" class="min-h-[36px] px-gutter-sm rounded-md border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-body text-label-md">
+              ${isShown ? 'Hide Password' : 'View Password'}
+            </button>
+            <button type="button" onclick="resetStudentPassword(${idx})" class="min-h-[36px] px-gutter-sm rounded-md bg-primary-95 text-light-primary font-body text-label-md">
+              Reset Password
+            </button>
+          </div>
+        `;
+        list.appendChild(row);
+      });
+    }
+
+    function toggleUserFeature(studentIdx, featureKey) {
+      const st = adminState.students[studentIdx];
+      if (!Array.isArray(st.allowedFeatures)) st.allowedFeatures = [];
+      const pos = st.allowedFeatures.indexOf(featureKey);
+      if (pos >= 0) {
+        st.allowedFeatures.splice(pos, 1);
+      } else {
+        st.allowedFeatures.push(featureKey);
+      }
+      st.pro = st.allowedFeatures.length === PRO_FEATURES.length;
+      persistAdmin();
+      renderStudents();
+    }
+
+    function toggleRevealPassword(id) {
+      revealedPasswords[id] = !revealedPasswords[id];
+      renderStudents();
+    }
+
+    function resetStudentPassword(idx) {
+      const tempPass = 'Temp#' + Math.floor(1000 + Math.random() * 9000);
+      adminState.students[idx].password = tempPass;
+      revealedPasswords[adminState.students[idx].id] = true;
+      persistAdmin();
+      renderStudents();
+    }
+
+    function addCustomCode(e) {
+      e.preventDefault();
+      const input = document.getElementById('new-code-input');
+      const val = input.value.trim().toUpperCase().replace(/\s+/g, '-');
+      if (!val) return;
+      adminState.codes.unshift({ code: val, active: true, uses: 0 });
+      input.value = '';
+      persistAdmin();
+      renderAll();
+    }
+
+    function generateRandomCode() {
+      const suffix = Math.floor(1000 + Math.random() * 9000);
+      adminState.codes.unshift({ code: `CM-FREE-${suffix}`, active: true, uses: 0 });
+      persistAdmin();
+      renderAll();
+    }
+
+    function toggleCode(idx) {
+      adminState.codes[idx].active = !adminState.codes[idx].active;
+      persistAdmin();
+      renderAll();
+    }
+
+    function toggleStudentPro(idx) {
+      const nextPro = !adminState.students[idx].pro;
+      adminState.students[idx].pro = nextPro;
+      adminState.students[idx].allowedFeatures = nextPro
+        ? PRO_FEATURES.map((f) => f.key)
+        : [];
+      persistAdmin();
+      renderAll();
+    }
+
+    function adjustLimit(delta) {
+      adminState.freeLimit = Math.max(1, Math.min(10, adminState.freeLimit + delta));
+      persistAdmin();
+      renderAll();
+    }
+
+    function saveSettings() {
+      adminState.ocrEnabled = document.getElementById('toggle-ocr').checked;
+      adminState.beginnerMode = document.getElementById('toggle-beginner').checked;
+      persistAdmin();
+    }
+
+    loadAdmin();
+  </script>
+
+
+</body></html>

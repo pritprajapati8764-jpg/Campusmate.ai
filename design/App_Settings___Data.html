@@ -1,0 +1,695 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>App Settings &amp; Data — CampusMate AI</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="e2d7ec1c20c99b35===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'success': '#15803D',
+        'on-success': '#FFFFFF',
+        'success-container': '#DCFCE7',
+        'on-success-container': '#14532D',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FEF3C7',
+        'on-warning-container': '#78350F',
+        'primary-90': '#DBE1FF',
+        'primary-95': '#EEF0FF',
+        'secondary-90': '#EADDFF',
+        'secondary-95': '#F7EDFF',
+        'light-primary': '#004AC6',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#2563EB',
+        'light-on-primary-container': '#FFFFFF',
+        'light-secondary': '#712AE2',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#8A4CFC',
+        'light-on-secondary-container': '#FFFFFF',
+        'light-tertiary': '#943700',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#BC4800',
+        'light-on-tertiary-container': '#FFEDE6',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FAF8FF',
+        'light-on-background': '#191B23',
+        'light-surface': '#FAF8FF',
+        'light-surface-dim': '#D9D9E5',
+        'light-surface-bright': '#FAF8FF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F3F3FE',
+        'light-surface-container': '#EDEDF9',
+        'light-surface-container-high': '#E7E7F3',
+        'light-surface-container-highest': '#E1E2ED',
+        'light-on-surface': '#191B23',
+        'light-surface-variant': '#DFE1F4',
+        'light-on-surface-variant': '#434655',
+        'light-outline': '#737686',
+        'light-outline-variant': '#C3C6D7',
+        'light-inverse-surface': '#2E3039',
+        'light-inverse-on-surface': '#F0F0FB',
+        'light-inverse-primary': '#B4C5FF',
+        'dark-primary': '#B4C5FF',
+        'dark-on-primary': '#002A78',
+        'dark-primary-container': '#2563EB',
+        'dark-on-primary-container': '#EEEFFF',
+        'dark-secondary': '#D2BBFF',
+        'dark-on-secondary': '#3F008E',
+        'dark-secondary-container': '#6001D1',
+        'dark-on-secondary-container': '#C9AEFF',
+        'dark-tertiary': '#FFB596',
+        'dark-on-tertiary': '#581E00',
+        'dark-tertiary-container': '#BC4800',
+        'dark-on-tertiary-container': '#FFEDE6',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#11131B',
+        'dark-on-background': '#E1E2ED',
+        'dark-surface': '#11131B',
+        'dark-surface-dim': '#11131B',
+        'dark-surface-bright': '#373942',
+        'dark-surface-container-lowest': '#0C0E16',
+        'dark-surface-container-low': '#191B23',
+        'dark-surface-container': '#1D1F27',
+        'dark-surface-container-high': '#282A32',
+        'dark-surface-container-highest': '#32343D',
+        'dark-on-surface': '#E1E2ED',
+        'dark-surface-variant': '#434655',
+        'dark-on-surface-variant': '#C3C6D7',
+        'dark-outline': '#8D90A0',
+        'dark-outline-variant': '#434655',
+        'dark-inverse-surface': '#E1E2ED',
+        'dark-inverse-on-surface': '#2E3039',
+        'dark-inverse-primary': '#0053DB',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '20px',
+        'section': '24px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Red Hat Text"', 'sans-serif'],
+        'headline': ['"Red Hat Text"', 'sans-serif'],
+        'title': ['"Red Hat Text"', 'sans-serif'],
+        'body': ['"Radio Canada Big"', 'sans-serif'],
+        'label': ['"Radio Canada Big"', 'sans-serif'],
+        'mono': ['"Fira Code"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['24px', { lineHeight: '30px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['20px', { lineHeight: '26px', letterSpacing: '-0.15px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '21px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '240ms',
+        'surface-exit': '160ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@500&amp;family=Radio+Canada+Big:wght@400;500;600;700&amp;family=Red+Hat+Text:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block; width: 1em; height: 1em; line-height: 1 !important;
+      box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle;
+    }
+    html[data-custom-theme="true"] body,
+    html[data-custom-theme="true"] #app-shell-root,
+    html[data-custom-theme="true"] #app-header {
+      background-color: var(--cm-bg) !important;
+      color: var(--cm-text) !important;
+    }
+    html[data-custom-theme="true"] article.theme-card {
+      background-color: var(--cm-surface) !important;
+      color: var(--cm-text) !important;
+    }
+    html[data-custom-theme="true"] #header-logo-box,
+    html[data-custom-theme="true"] .theme-accent-btn {
+      background-color: var(--cm-accent) !important;
+      color: var(--cm-on-accent) !important;
+    }
+  </style>
+</head>
+<body class="bg-light-surface dark:bg-dark-surface text-light-on-surface dark:text-dark-on-surface font-body antialiased">
+  <div id="app-shell-root" class="min-h-screen max-w-[430px] mx-auto bg-light-surface dark:bg-dark-surface flex flex-col pb-24 transition-colors duration-state-change">
+
+    <!-- Top App Header (Shell Parity + Dark Mode Tokens) -->
+    <header id="app-header" class="sticky top-0 z-30 bg-light-surface dark:bg-dark-surface border-b border-light-outline-variant dark:border-dark-outline-variant px-page-margin py-gutter-md flex items-center justify-between gap-gutter-md transition-colors duration-state-change">
+      <div class="flex items-center gap-gutter-sm">
+        <button type="button" onclick="toggleSideMenu()" aria-label="Open feature menu" class="w-9 h-9 rounded-md bg-light-surface-container-low dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant text-light-on-surface dark:text-dark-on-surface flex items-center justify-center">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">menu</span>
+        </button>
+        <div id="header-logo-box" class="w-9 h-9 rounded-md bg-light-primary dark:bg-dark-primary text-light-on-primary dark:text-dark-on-primary flex items-center justify-center transition-colors duration-state-change">
+          <span id="header-logo-icon" class="material-symbols-outlined text-[20px]" aria-hidden="true">school</span>
+        </div>
+        <div>
+          <span class="font-headline text-title-md text-light-on-surface dark:text-dark-on-surface block" data-design-text-token="title-md">CampusMate AI</span>
+          <span class="font-body text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant block" data-design-text-token="label-sm">Settings &amp; Export</span>
+        </div>
+      </div>
+
+      <span id="role-pill" class="inline-flex items-center gap-gutter-xs min-h-[36px] px-gutter-md py-gutter-xs rounded-full bg-secondary-95 dark:bg-dark-secondary-container text-light-secondary dark:text-dark-on-secondary-container border border-light-outline-variant dark:border-dark-outline-variant font-body text-label-md" data-design-text-token="label-md">User &amp; Admin</span>
+    </header>
+
+    <!-- Main Settings Content -->
+    <main class="flex-1 px-page-margin pt-gutter-lg flex flex-col gap-section">
+
+      <!-- Header -->
+      <section class="flex flex-col gap-gutter-sm">
+        <h1 class="font-headline text-headline-lg text-light-on-surface dark:text-dark-on-surface" data-design-text-token="headline-lg">App Settings</h1>
+        <p class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant text-balance" data-design-text-token="body-sm">Customize theme, logo color, PIN lock, and Excel export.</p>
+      </section>
+
+      <!-- 1. Theme, Brand Color & Logo Appearance -->
+      <section class="flex flex-col gap-gutter-md">
+        <h2 class="font-headline text-title-lg text-light-on-surface dark:text-dark-on-surface" data-design-text-token="title-lg">Appearance &amp; Theme</h2>
+
+        <article class="theme-card bg-light-surface-container-lowest dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant rounded-lg p-gutter-lg flex flex-col gap-gutter-md transition-colors duration-state-change">
+          <div class="flex items-center justify-between gap-gutter-md">
+            <div>
+              <h3 class="font-headline text-title-md text-light-on-surface dark:text-dark-on-surface" data-design-text-token="title-md">App Theme Mode</h3>
+              <p class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="body-sm">Switch between Light and Dark study mode</p>
+            </div>
+            <span id="theme-badge" class="px-gutter-sm py-gutter-xs rounded-full bg-primary-95 dark:bg-dark-primary-container text-light-primary dark:text-dark-on-primary-container font-body text-label-sm shrink-0" data-design-text-token="label-sm">Light</span>
+          </div>
+
+          <div class="grid grid-cols-2 gap-gutter-sm">
+            <button type="button" onclick="setTheme(&#39;light&#39;)" id="btn-theme-light" class="theme-accent-btn min-h-[44px] px-gutter-md rounded-md bg-light-primary text-light-on-primary font-body text-label-md flex items-center justify-center gap-gutter-xs" data-design-text-token="label-md">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">light_mode</span>
+              <span>Light Mode</span>
+            </button>
+            <button type="button" onclick="setTheme(&#39;dark&#39;)" id="btn-theme-dark" class="min-h-[44px] px-gutter-md rounded-md bg-light-surface-container-low dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant text-light-on-surface dark:text-dark-on-surface font-body text-label-md flex items-center justify-center gap-gutter-xs" data-design-text-token="label-md">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">dark_mode</span>
+              <span>Dark Mode</span>
+            </button>
+          </div>
+
+          <!-- Full-App Theme Vibes -->
+          <div class="pt-gutter-sm border-t border-light-outline-variant dark:border-dark-outline-variant flex flex-col gap-gutter-sm">
+            <div class="flex items-center justify-between">
+              <span class="font-headline text-label-lg text-light-on-surface dark:text-dark-on-surface" data-design-text-token="label-lg">Full-App Theme Vibe</span>
+              <span id="vibe-badge" class="font-body text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="label-sm">Default</span>
+            </div>
+            <div class="grid grid-cols-2 gap-gutter-xs">
+              <button type="button" onclick="applyThemeVibe(&#39;default&#39;)" class="min-h-[40px] px-gutter-sm rounded-md bg-light-surface-container-low dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant text-light-on-surface dark:text-dark-on-surface font-body text-label-sm flex items-center justify-center gap-gutter-xs" data-design-text-token="label-sm">
+                <span class="material-symbols-outlined text-[16px]" aria-hidden="true">restart_alt</span>
+                <span>Default</span>
+              </button>
+              <button type="button" onclick="applyThemeVibe(&#39;aesthetic&#39;)" class="min-h-[40px] px-gutter-sm rounded-md bg-light-surface-container-low dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant text-light-on-surface dark:text-dark-on-surface font-body text-label-sm flex items-center justify-center gap-gutter-xs" data-design-text-token="label-sm">
+                <span class="material-symbols-outlined text-[16px]" aria-hidden="true">palette</span>
+                <span>Aesthetic</span>
+              </button>
+              <button type="button" onclick="applyThemeVibe(&#39;casual&#39;)" class="min-h-[40px] px-gutter-sm rounded-md bg-light-surface-container-low dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant text-light-on-surface dark:text-dark-on-surface font-body text-label-sm flex items-center justify-center gap-gutter-xs" data-design-text-token="label-sm">
+                <span class="material-symbols-outlined text-[16px]" aria-hidden="true">coffee</span>
+                <span>Casual</span>
+              </button>
+              <button type="button" onclick="applyThemeVibe(&#39;professional&#39;)" class="min-h-[40px] px-gutter-sm rounded-md bg-light-surface-container-low dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant text-light-on-surface dark:text-dark-on-surface font-body text-label-sm flex items-center justify-center gap-gutter-xs" data-design-text-token="label-sm">
+                <span class="material-symbols-outlined text-[16px]" aria-hidden="true">work</span>
+                <span>Professional</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Custom Full-App Colors -->
+          <div class="pt-gutter-sm border-t border-light-outline-variant dark:border-dark-outline-variant flex flex-col gap-gutter-sm">
+            <div class="flex items-center justify-between">
+              <span class="font-headline text-label-lg text-light-on-surface dark:text-dark-on-surface" data-design-text-token="label-lg">Custom App Colors</span>
+              <button type="button" onclick="resetThemeColors()" class="font-body text-label-sm text-light-primary dark:text-dark-primary" data-design-text-token="label-sm">Reset</button>
+            </div>
+            <div class="grid grid-cols-3 gap-gutter-xs">
+              <label class="flex flex-col items-center gap-gutter-xs p-gutter-xs rounded-md bg-light-surface-container-low dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant cursor-pointer">
+                <input type="color" id="custom-bg-color" value="#F8FAFC" onchange="applyCustomColors()" aria-label="Custom app background color" class="w-8 h-8 rounded-sm border-0 bg-transparent cursor-pointer">
+                <span class="font-body text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="label-sm">Background</span>
+              </label>
+              <label class="flex flex-col items-center gap-gutter-xs p-gutter-xs rounded-md bg-light-surface-container-low dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant cursor-pointer">
+                <input type="color" id="custom-surface-color" value="#FFFFFF" onchange="applyCustomColors()" aria-label="Custom card surface color" class="w-8 h-8 rounded-sm border-0 bg-transparent cursor-pointer">
+                <span class="font-body text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="label-sm">Card</span>
+              </label>
+              <label class="flex flex-col items-center gap-gutter-xs p-gutter-xs rounded-md bg-light-surface-container-low dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant cursor-pointer">
+                <input type="color" id="custom-accent-color" value="#2563EB" onchange="applyCustomColors()" aria-label="Custom accent and logo color" class="w-8 h-8 rounded-sm border-0 bg-transparent cursor-pointer">
+                <span class="font-body text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="label-sm">Accent/Logo</span>
+              </label>
+            </div>
+          </div>
+
+          <!-- Brand & Logo Color Picker -->
+          <div class="pt-gutter-sm border-t border-light-outline-variant dark:border-dark-outline-variant flex flex-col gap-gutter-sm">
+            <div class="flex items-center justify-between">
+              <span class="font-headline text-label-lg text-light-on-surface dark:text-dark-on-surface" data-design-text-token="label-lg">Accent &amp; Logo Color</span>
+              <span id="accent-name-badge" class="font-body text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="label-sm">Cobalt Blue</span>
+            </div>
+            <div class="grid grid-cols-4 gap-gutter-xs">
+              <button type="button" onclick="setAccent(&#39;primary&#39;, &#39;Cobalt Blue&#39;)" class="min-h-[40px] rounded-md bg-light-primary text-light-on-primary font-body text-label-sm" data-design-text-token="label-sm">Blue</button>
+              <button type="button" onclick="setAccent(&#39;secondary&#39;, &#39;Academic Violet&#39;)" class="min-h-[40px] rounded-md bg-light-secondary text-light-on-secondary font-body text-label-sm" data-design-text-token="label-sm">Violet</button>
+              <button type="button" onclick="setAccent(&#39;success&#39;, &#39;Campus Emerald&#39;)" class="min-h-[40px] rounded-md bg-success text-on-success font-body text-label-sm" data-design-text-token="label-sm">Emerald</button>
+              <button type="button" onclick="setAccent(&#39;warning&#39;, &#39;Warm Amber&#39;)" class="min-h-[40px] rounded-md bg-warning text-on-warning font-body text-label-sm" data-design-text-token="label-sm">Amber</button>
+            </div>
+          </div>
+
+          <!-- App Logo Icon Picker -->
+          <div class="pt-gutter-sm border-t border-light-outline-variant dark:border-dark-outline-variant flex flex-col gap-gutter-sm">
+            <span class="font-headline text-label-lg text-light-on-surface dark:text-dark-on-surface" data-design-text-token="label-lg">App Logo Icon</span>
+            <div class="grid grid-cols-4 gap-gutter-xs">
+              <button type="button" onclick="setLogoIcon(&#39;school&#39;)" aria-label="Graduation cap logo" class="min-h-[44px] rounded-md bg-light-surface-container-low dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant text-light-on-surface dark:text-dark-on-surface flex items-center justify-center"><span class="material-symbols-outlined text-[20px]" aria-hidden="true">school</span></button>
+              <button type="button" onclick="setLogoIcon(&#39;auto_stories&#39;)" aria-label="Open book logo" class="min-h-[44px] rounded-md bg-light-surface-container-low dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant text-light-on-surface dark:text-dark-on-surface flex items-center justify-center"><span class="material-symbols-outlined text-[20px]" aria-hidden="true">auto_stories</span></button>
+              <button type="button" onclick="setLogoIcon(&#39;terminal&#39;)" aria-label="Code terminal logo" class="min-h-[44px] rounded-md bg-light-surface-container-low dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant text-light-on-surface dark:text-dark-on-surface flex items-center justify-center"><span class="material-symbols-outlined text-[20px]" aria-hidden="true">terminal</span></button>
+              <button type="button" onclick="setLogoIcon(&#39;psychology&#39;)" aria-label="AI brain logo" class="min-h-[44px] rounded-md bg-light-surface-container-low dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant text-light-on-surface dark:text-dark-on-surface flex items-center justify-center"><span class="material-symbols-outlined text-[20px]" aria-hidden="true">psychology</span></button>
+            </div>
+          </div>
+        </article>
+      </section>
+
+      <!-- 2. Personal App Lock -->
+      <section class="flex flex-col gap-gutter-md">
+        <h2 class="font-headline text-title-lg text-light-on-surface dark:text-dark-on-surface" data-design-text-token="title-lg">App Lock &amp; Privacy</h2>
+
+        <article class="theme-card bg-light-surface-container-lowest dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant rounded-lg p-gutter-lg flex flex-col gap-gutter-md transition-colors duration-state-change">
+          <label class="flex items-center justify-between gap-gutter-md cursor-pointer">
+            <div>
+              <span class="font-headline text-title-md text-light-on-surface dark:text-dark-on-surface block" data-design-text-token="title-md">Enable 4-Digit App Lock</span>
+              <span class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant block" data-design-text-token="body-sm">Require your PIN when opening CampusMate AI</span>
+            </div>
+            <input type="checkbox" id="applock-toggle" onchange="toggleAppLock()" class="w-5 h-5 rounded-sm text-light-primary border-light-outline-variant focus:ring-light-primary">
+          </label>
+
+          <form onsubmit="saveAppPin(event)" class="flex items-center gap-gutter-sm">
+            <input id="applock-pin-input" type="password" inputmode="numeric" maxlength="4" placeholder="Set 4-digit PIN (e.g. 2026)" aria-label="Set 4-digit app lock PIN" class="flex-1 min-h-[44px] px-gutter-md rounded-md bg-light-surface-container-low dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant font-mono text-body-md text-light-on-surface dark:text-dark-on-surface placeholder:text-light-on-surface-variant dark:placeholder:text-dark-on-surface-variant focus:border-light-primary focus:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+            <button type="submit" class="theme-accent-btn min-h-[44px] px-gutter-lg rounded-md bg-light-primary dark:bg-dark-primary text-light-on-primary dark:text-dark-on-primary font-body text-label-md shrink-0" data-design-text-token="label-md">Save PIN</button>
+          </form>
+
+          <div class="flex items-center justify-between gap-gutter-sm flex-wrap">
+            <span id="pin-status-text" class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="body-sm">Default PIN: 1234</span>
+            <div class="flex items-center gap-gutter-xs">
+              <button type="button" onclick="openLockPreview()" class="min-h-[36px] px-gutter-md py-gutter-xs rounded-full bg-secondary-95 dark:bg-dark-secondary-container text-light-secondary dark:text-dark-on-secondary-container font-body text-label-md" data-design-text-token="label-md">Test Lock Screen</button>
+              <button type="button" onclick="removeAppLock()" class="min-h-[36px] px-gutter-md py-gutter-xs rounded-full bg-light-error text-light-on-error font-body text-label-md" data-design-text-token="label-md">Remove App Lock</button>
+            </div>
+          </div>
+        </article>
+      </section>
+
+      <!-- 3. Export Data for Excel / CSV / JSON -->
+      <section class="flex flex-col gap-gutter-md">
+        <div class="flex items-center justify-between">
+          <h2 class="font-headline text-title-lg text-light-on-surface dark:text-dark-on-surface" data-design-text-token="title-lg">Export Data (Excel / CSV)</h2>
+          <span class="px-gutter-sm py-gutter-xs rounded-full bg-success-container text-on-success-container font-body text-label-sm" data-design-text-token="label-sm">Ready</span>
+        </div>
+
+        <article class="bg-light-surface-container-lowest dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant rounded-lg p-gutter-lg flex flex-col gap-gutter-md">
+          <div class="grid grid-cols-2 gap-gutter-sm">
+            <label class="flex flex-col gap-gutter-xs">
+              <span class="font-body text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="label-sm">Dataset</span>
+              <select id="export-dataset" onchange="renderExportPreview()" class="min-h-[44px] px-gutter-sm rounded-md bg-light-surface-container-low dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant text-body-sm text-light-on-surface dark:text-dark-on-surface focus:border-light-primary focus:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+                <option value="students">Student Accounts &amp; Pro</option>
+                <option value="study">Study Notes &amp; Progress</option>
+                <option value="tasks">Tasks &amp; Exam Dates</option>
+              </select>
+            </label>
+
+            <label class="flex flex-col gap-gutter-xs">
+              <span class="font-body text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="label-sm">Format</span>
+              <select id="export-format" onchange="renderExportPreview()" class="min-h-[44px] px-gutter-sm rounded-md bg-light-surface-container-low dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant text-body-sm text-light-on-surface dark:text-dark-on-surface focus:border-light-primary focus:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+                <option value="csv">Excel (CSV)</option>
+                <option value="tsv">Excel Paste (TSV)</option>
+                <option value="json">JSON</option>
+              </select>
+            </label>
+          </div>
+
+          <pre id="export-preview" class="p-gutter-md rounded-md bg-light-surface-container-low dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant font-mono text-body-sm text-light-on-surface dark:text-dark-on-surface overflow-x-auto whitespace-pre"></pre>
+
+          <button type="button" onclick="copyExportData()" id="copy-export-btn" class="w-full min-h-[44px] px-gutter-lg rounded-md bg-light-secondary dark:bg-dark-secondary text-light-on-secondary dark:text-dark-on-secondary font-body text-label-lg flex items-center justify-center gap-gutter-xs" data-design-text-token="label-lg">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">content_copy</span>
+            <span>Copy Data for Excel</span>
+          </button>
+        </article>
+      </section>
+
+    </main>
+
+    <!-- Bottom Navigation Shell -->
+    <nav aria-label="Primary navigation" class="fixed bottom-0 left-0 right-0 z-40 max-w-[430px] mx-auto bg-light-surface-container-lowest dark:bg-dark-surface-container-low border-t border-light-outline-variant dark:border-dark-outline-variant px-gutter-md py-gutter-sm grid grid-cols-4 gap-gutter-xs">
+      <a href="../home-dashboard/HomeDashboard.html" class="flex flex-col items-center justify-center gap-gutter-xs py-gutter-xs rounded-md text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-primary">
+        <span class="material-symbols-outlined text-[22px]" aria-hidden="true">home</span>
+        <span class="font-body text-label-sm" data-design-text-token="label-sm">Home</span>
+      </a>
+      <a href="../upload-notes/UploadNotes.html" class="flex flex-col items-center justify-center gap-gutter-xs py-gutter-xs rounded-md text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-primary">
+        <span class="material-symbols-outlined text-[22px]" aria-hidden="true">upload_file</span>
+        <span class="font-body text-label-sm" data-design-text-token="label-sm">Upload</span>
+      </a>
+      <a href="../ask-ai/AIChatExplanation.html" class="flex flex-col items-center justify-center gap-gutter-xs py-gutter-xs rounded-md text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-secondary">
+        <span class="material-symbols-outlined text-[22px]" aria-hidden="true">chat_bubble</span>
+        <span class="font-body text-label-sm" data-design-text-token="label-sm">Ask AI</span>
+      </a>
+      <a href="../plans/PlansPremium.html" class="flex flex-col items-center justify-center gap-gutter-xs py-gutter-xs rounded-md text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-primary">
+        <span class="material-symbols-outlined text-[22px]" aria-hidden="true">workspace_premium</span>
+        <span class="font-body text-label-sm" data-design-text-token="label-sm">Plans</span>
+      </a>
+    </nav>
+
+    <!-- App Lock PIN Modal Overlay -->
+    <div id="lock-overlay" class="hidden fixed inset-0 z-50 bg-light-surface/95 dark:bg-dark-surface/95 flex items-center justify-center p-page-margin">
+      <div class="w-full max-w-[340px] bg-light-surface-container-lowest dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant rounded-xl p-gutter-lg flex flex-col items-center text-center gap-gutter-md">
+        <div class="w-12 h-12 rounded-full bg-primary-95 dark:bg-dark-primary-container text-light-primary dark:text-dark-on-primary-container flex items-center justify-center">
+          <span class="material-symbols-outlined text-[24px]" aria-hidden="true">lock</span>
+        </div>
+        <div>
+          <h2 class="font-headline text-title-lg text-light-on-surface dark:text-dark-on-surface" data-design-text-token="title-lg">CampusMate Locked</h2>
+          <p class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="body-sm">Enter your 4-digit PIN to unlock</p>
+        </div>
+        <input id="unlock-pin-input" type="password" inputmode="numeric" maxlength="4" placeholder="••••" aria-label="Unlock PIN" class="w-40 min-h-[44px] text-center font-mono text-headline-md rounded-md bg-light-surface-container-low dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant text-light-on-surface dark:text-dark-on-surface focus:border-light-primary focus:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+        <p id="unlock-error" class="hidden font-body text-body-sm text-light-error dark:text-dark-error" data-design-text-token="body-sm">Incorrect PIN. Try again.</p>
+        <div class="flex items-center gap-gutter-sm w-full">
+          <button type="button" onclick="closeLockPreview()" class="flex-1 min-h-[44px] rounded-md border border-light-outline-variant dark:border-dark-outline-variant text-light-on-surface dark:text-dark-on-surface font-body text-label-md" data-design-text-token="label-md">Cancel</button>
+          <button type="button" onclick="verifyUnlockPin()" class="flex-1 min-h-[44px] rounded-md bg-light-primary dark:bg-dark-primary text-light-on-primary dark:text-dark-on-primary font-body text-label-md" data-design-text-token="label-md">Unlock</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Three-Line Side Menu Drawer -->
+    <div id="side-menu-drawer" class="hidden fixed inset-0 z-50 flex">
+      <div onclick="toggleSideMenu()" class="fixed inset-0 bg-light-on-surface/40"></div>
+      <aside class="relative z-10 w-72 max-w-[85vw] min-h-screen bg-light-surface-container-lowest dark:bg-dark-surface-container-low border-r border-light-outline-variant dark:border-dark-outline-variant p-gutter-lg flex flex-col justify-between gap-gutter-lg">
+        <div class="flex flex-col gap-gutter-lg">
+          <div class="flex items-center justify-between">
+            <div class="flex items-center gap-gutter-sm">
+              <div class="w-8 h-8 rounded-md bg-light-primary text-light-on-primary flex items-center justify-center">
+                <span class="material-symbols-outlined text-[18px]" aria-hidden="true">school</span>
+              </div>
+              <span class="font-headline text-title-md text-light-on-surface dark:text-dark-on-surface" data-design-text-token="title-md">CampusMate AI</span>
+            </div>
+            <button type="button" onclick="toggleSideMenu()" aria-label="Close menu" class="w-9 h-9 rounded-full bg-light-surface-container-low dark:bg-dark-surface-container text-light-on-surface dark:text-dark-on-surface flex items-center justify-center">
+              <span class="material-symbols-outlined text-[20px]" aria-hidden="true">close</span>
+            </button>
+          </div>
+          <nav aria-label="All features" class="flex flex-col gap-gutter-xs">
+            <a href="../home-dashboard/HomeDashboard.html" class="flex items-center gap-gutter-md px-gutter-md py-gutter-sm rounded-md text-light-on-surface dark:text-dark-on-surface hover:bg-primary-95 font-body text-label-lg"><span class="material-symbols-outlined text-[20px]" aria-hidden="true">home</span><span>Home Dashboard</span></a>
+            <a href="../upload-notes/UploadNotes.html" class="flex items-center gap-gutter-md px-gutter-md py-gutter-sm rounded-md text-light-on-surface dark:text-dark-on-surface hover:bg-primary-95 font-body text-label-lg"><span class="material-symbols-outlined text-[20px]" aria-hidden="true">upload_file</span><span>Upload &amp; AI Breakdown</span></a>
+            <a href="../ask-ai/AIChatExplanation.html" class="flex items-center gap-gutter-md px-gutter-md py-gutter-sm rounded-md text-light-on-surface dark:text-dark-on-surface hover:bg-secondary-95 font-body text-label-lg"><span class="material-symbols-outlined text-[20px]" aria-hidden="true">chat_bubble</span><span>AI Chat Explanation</span></a>
+            <a href="../subjects/SubjectLibrary.html" class="flex items-center gap-gutter-md px-gutter-md py-gutter-sm rounded-md text-light-on-surface dark:text-dark-on-surface hover:bg-primary-95 font-body text-label-lg"><span class="material-symbols-outlined text-[20px]" aria-hidden="true">folder_special</span><span>Subject Vault &amp; PDFs</span></a>
+            <a href="../study-tools/AIStudyToolkit.html" class="flex items-center gap-gutter-md px-gutter-md py-gutter-sm rounded-md text-light-on-surface dark:text-dark-on-surface hover:bg-secondary-95 font-body text-label-lg"><span class="material-symbols-outlined text-[20px]" aria-hidden="true">auto_awesome</span><span>AI Study &amp; Exam Hub</span></a>
+            <a href="../planner/StudyPlanner.html" class="flex items-center gap-gutter-md px-gutter-md py-gutter-sm rounded-md text-light-on-surface dark:text-dark-on-surface hover:bg-primary-95 font-body text-label-lg"><span class="material-symbols-outlined text-[20px]" aria-hidden="true">calendar_month</span><span>Planner &amp; Focus Mode</span></a>
+            <a href="../plans/PlansPremium.html" class="flex items-center gap-gutter-md px-gutter-md py-gutter-sm rounded-md text-light-on-surface dark:text-dark-on-surface hover:bg-secondary-95 font-body text-label-lg"><span class="material-symbols-outlined text-[20px]" aria-hidden="true">workspace_premium</span><span>Plans &amp; Pro Pass</span></a>
+            <a href="AppSettings.html" class="flex items-center gap-gutter-md px-gutter-md py-gutter-sm rounded-md bg-primary-95 text-light-primary font-body text-label-lg"><span class="material-symbols-outlined text-[20px]" aria-hidden="true">settings</span><span>Settings &amp; Export</span></a>
+          </nav>
+        </div>
+        <div class="pt-gutter-md border-t border-light-outline-variant dark:border-dark-outline-variant flex flex-col gap-gutter-xs">
+          <a href="../auth/SignInSignUp.html" class="flex items-center gap-gutter-md px-gutter-md py-gutter-sm rounded-md text-light-on-surface-variant dark:text-dark-on-surface-variant font-body text-label-md"><span class="material-symbols-outlined text-[18px]" aria-hidden="true">person</span><span>Student Account</span></a>
+          <a href="../owner-auth/OwnerSignIn.html" class="flex items-center gap-gutter-md px-gutter-md py-gutter-sm rounded-md text-light-on-surface-variant dark:text-dark-on-surface-variant font-body text-label-md"><span class="material-symbols-outlined text-[18px]" aria-hidden="true">admin_panel_settings</span><span>Owner Console</span></a>
+        </div>
+      </aside>
+    </div>
+
+  </div>
+
+  <script>
+    const THEME_KEY = 'campusmate_theme_v1';
+    const BRAND_KEY = 'campusmate_brand_v1';
+    const LOCK_KEY = 'campusmate_applock_v1';
+    const FULL_THEME_KEY = 'campusmate_fulltheme_v1';
+    let lockState = { enabled: false, pin: '1234' };
+    let brandState = { accent: 'primary', accentLabel: 'Cobalt Blue', logoIcon: 'school' };
+    const THEME_VIBES = {
+      default: null,
+      aesthetic: { label: 'Aesthetic', bg: '#FDF7FA', surface: '#FFFFFF', accent: '#9D4EDD' },
+      casual: { label: 'Casual', bg: '#F3FAF6', surface: '#FFFFFF', accent: '#0D9488' },
+      professional: { label: 'Professional', bg: '#EFF3F8', surface: '#FFFFFF', accent: '#1E3A8A' }
+    };
+
+    function getContrastText(hex) {
+      const clean = (hex || '#FFFFFF').replace('#', '');
+      const r = parseInt(clean.substring(0, 2), 16) || 255;
+      const g = parseInt(clean.substring(2, 4), 16) || 255;
+      const b = parseInt(clean.substring(4, 6), 16) || 255;
+      const lum = (0.299 * r + 0.587 * g + 0.114 * b) / 255;
+      return lum > 0.6 ? '#0F172A' : '#FFFFFF';
+    }
+
+    function applyCustomThemeVariables(cfg) {
+      const html = document.documentElement;
+      if (!cfg) {
+        html.removeAttribute('data-custom-theme');
+        html.style.removeProperty('--cm-bg');
+        html.style.removeProperty('--cm-surface');
+        html.style.removeProperty('--cm-accent');
+        html.style.removeProperty('--cm-text');
+        html.style.removeProperty('--cm-on-accent');
+        document.getElementById('vibe-badge').textContent = 'Default';
+        return;
+      }
+      html.setAttribute('data-custom-theme', 'true');
+      html.style.setProperty('--cm-bg', cfg.bg);
+      html.style.setProperty('--cm-surface', cfg.surface);
+      html.style.setProperty('--cm-accent', cfg.accent);
+      html.style.setProperty('--cm-text', getContrastText(cfg.bg));
+      html.style.setProperty('--cm-on-accent', getContrastText(cfg.accent));
+      document.getElementById('custom-bg-color').value = cfg.bg;
+      document.getElementById('custom-surface-color').value = cfg.surface;
+      document.getElementById('custom-accent-color').value = cfg.accent;
+      document.getElementById('vibe-badge').textContent = cfg.label || 'Custom';
+    }
+
+    function applyThemeVibe(vibeId) {
+      const cfg = THEME_VIBES[vibeId] || null;
+      applyCustomThemeVariables(cfg);
+      try {
+        if (cfg) localStorage.setItem(FULL_THEME_KEY, JSON.stringify(cfg));
+        else localStorage.removeItem(FULL_THEME_KEY);
+      } catch (e) {}
+    }
+
+    function applyCustomColors() {
+      const cfg = {
+        label: 'Custom',
+        bg: document.getElementById('custom-bg-color').value,
+        surface: document.getElementById('custom-surface-color').value,
+        accent: document.getElementById('custom-accent-color').value
+      };
+      applyCustomThemeVariables(cfg);
+      try { localStorage.setItem(FULL_THEME_KEY, JSON.stringify(cfg)); } catch (e) {}
+    }
+
+    function resetThemeColors() {
+      applyThemeVibe('default');
+      document.getElementById('custom-bg-color').value = '#F8FAFC';
+      document.getElementById('custom-surface-color').value = '#FFFFFF';
+      document.getElementById('custom-accent-color').value = '#2563EB';
+    }
+
+    function setTheme(mode) {
+      const html = document.documentElement;
+      if (mode === 'dark') {
+        html.classList.add('dark');
+        document.getElementById('theme-badge').textContent = 'Dark';
+      } else {
+        html.classList.remove('dark');
+        document.getElementById('theme-badge').textContent = 'Light';
+      }
+      try { localStorage.setItem(THEME_KEY, mode); } catch (e) {}
+    }
+
+    function setAccent(role, label) {
+      brandState.accent = role;
+      brandState.accentLabel = label;
+      const box = document.getElementById('header-logo-box');
+      const map = {
+        primary: 'w-9 h-9 rounded-md bg-light-primary dark:bg-dark-primary text-light-on-primary dark:text-dark-on-primary flex items-center justify-center transition-colors duration-state-change',
+        secondary: 'w-9 h-9 rounded-md bg-light-secondary dark:bg-dark-secondary text-light-on-secondary dark:text-dark-on-secondary flex items-center justify-center transition-colors duration-state-change',
+        success: 'w-9 h-9 rounded-md bg-success text-on-success flex items-center justify-center transition-colors duration-state-change',
+        warning: 'w-9 h-9 rounded-md bg-warning text-on-warning flex items-center justify-center transition-colors duration-state-change'
+      };
+      box.className = map[role] || map.primary;
+      document.getElementById('accent-name-badge').textContent = label;
+      try { localStorage.setItem(BRAND_KEY, JSON.stringify(brandState)); } catch (e) {}
+    }
+
+    function setLogoIcon(iconName) {
+      brandState.logoIcon = iconName;
+      document.getElementById('header-logo-icon').textContent = iconName;
+      try { localStorage.setItem(BRAND_KEY, JSON.stringify(brandState)); } catch (e) {}
+    }
+
+    function loadSettings() {
+      try {
+        const savedTheme = localStorage.getItem(THEME_KEY);
+        if (savedTheme === 'dark') setTheme('dark');
+        const fullThemeRaw = localStorage.getItem(FULL_THEME_KEY);
+        if (fullThemeRaw) applyCustomThemeVariables(JSON.parse(fullThemeRaw));
+        const brandRaw = localStorage.getItem(BRAND_KEY);
+        if (brandRaw) {
+          brandState = Object.assign(brandState, JSON.parse(brandRaw));
+          setAccent(brandState.accent, brandState.accentLabel);
+          setLogoIcon(brandState.logoIcon);
+        }
+        const lockRaw = localStorage.getItem(LOCK_KEY);
+        if (lockRaw) lockState = Object.assign(lockState, JSON.parse(lockRaw));
+      } catch (e) {}
+      document.getElementById('applock-toggle').checked = !!lockState.enabled;
+      document.getElementById('pin-status-text').textContent = lockState.pin
+        ? `Active PIN: ${'*'.repeat(lockState.pin.length)}`
+        : 'App Lock removed (no PIN active)';
+      renderExportPreview();
+    }
+
+    function toggleAppLock() {
+      const checked = document.getElementById('applock-toggle').checked;
+      if (checked && !lockState.pin) {
+        lockState.pin = '1234';
+        document.getElementById('pin-status-text').textContent = 'Default PIN enabled (1234)';
+      }
+      lockState.enabled = checked;
+      try { localStorage.setItem(LOCK_KEY, JSON.stringify(lockState)); } catch (e) {}
+    }
+
+    function saveAppPin(e) {
+      e.preventDefault();
+      const val = document.getElementById('applock-pin-input').value.trim();
+      if (!/^\d{4}$/.test(val)) {
+        document.getElementById('pin-status-text').textContent = 'Please enter exactly 4 digits.';
+        return;
+      }
+      lockState.pin = val;
+      lockState.enabled = true;
+      document.getElementById('applock-toggle').checked = true;
+      document.getElementById('applock-pin-input').value = '';
+      document.getElementById('pin-status-text').textContent = 'Custom 4-digit PIN saved!';
+      try { localStorage.setItem(LOCK_KEY, JSON.stringify(lockState)); } catch (e) {}
+    }
+
+    function removeAppLock() {
+      lockState.enabled = false;
+      lockState.pin = '';
+      document.getElementById('applock-toggle').checked = false;
+      document.getElementById('applock-pin-input').value = '';
+      document.getElementById('pin-status-text').textContent = 'App Lock removed (no PIN active)';
+      try { localStorage.setItem(LOCK_KEY, JSON.stringify(lockState)); } catch (e) {}
+    }
+
+    function openLockPreview() {
+      if (!lockState.pin) {
+        document.getElementById('pin-status-text').textContent = 'Set a 4-digit PIN first to test lock screen.';
+        return;
+      }
+      document.getElementById('unlock-pin-input').value = '';
+      document.getElementById('unlock-error').classList.add('hidden');
+      document.getElementById('lock-overlay').classList.remove('hidden');
+    }
+
+    function closeLockPreview() {
+      document.getElementById('lock-overlay').classList.add('hidden');
+    }
+
+    function verifyUnlockPin() {
+      const entered = document.getElementById('unlock-pin-input').value.trim();
+      if (entered === lockState.pin) {
+        closeLockPreview();
+      } else {
+        document.getElementById('unlock-error').classList.remove('hidden');
+      }
+    }
+
+    function getDatasetRows(name) {
+      if (name === 'students') {
+        return [
+          ['User ID', 'Name', 'Email', 'Plan'],
+          ['CM-1042', 'Aarav Sharma', 'aarav.cse@college.edu.in', 'Free (Flashcards)'],
+          ['CM-1089', 'Priya Nair', 'priya.ece@vit.ac.in', 'All Pro'],
+          ['CM-1124', 'Rohan Kulkarni', 'rohan.it@coep.ac.in', 'Free']
+        ];
+      }
+      if (name === 'study') {
+        return [
+          ['Subject', 'Type', 'Title', 'Progress'],
+          ['Engg. Maths I', 'PDF Notes', 'Matrices & Rank.pdf', '74%'],
+          ['Basic Electrical', 'AI Solution', 'KVL Loop Convention', '58%'],
+          ['C Programming', 'AI Solution', 'Pointers vs Arrays', '82%']
+        ];
+      }
+      return [
+        ['Task', 'Due Date', 'Status', 'Reminder'],
+        ['BEE Tutorial Sheet 2', 'Tomorrow 10:00 AM', 'Pending', 'On'],
+        ['C Lab Record', 'Thu 02:00 PM', 'Done', 'Off'],
+        ['Mid-Sem Maths I', '22 Dec 2026', '12d left', 'On']
+      ];
+    }
+
+    function renderExportPreview() {
+      const ds = document.getElementById('export-dataset').value;
+      const fmt = document.getElementById('export-format').value;
+      const rows = getDatasetRows(ds);
+      let out = '';
+      if (fmt === 'csv') {
+        out = rows.map((r) => r.map((c) => `"${c}"`).join(',')).join('\n');
+      } else if (fmt === 'tsv') {
+        out = rows.map((r) => r.join('\t')).join('\n');
+      } else {
+        const headers = rows[0];
+        const objs = rows.slice(1).map((r) => Object.fromEntries(headers.map((h, i) => [h, r[i]])));
+        out = JSON.stringify(objs, null, 2);
+      }
+      document.getElementById('export-preview').textContent = out;
+    }
+
+    function copyExportData() {
+      const text = document.getElementById('export-preview').textContent;
+      try { navigator.clipboard.writeText(text); } catch (e) {}
+      const btn = document.getElementById('copy-export-btn');
+      btn.querySelector('span:last-child').textContent = 'Copied! Paste in Excel';
+      setTimeout(() => {
+        btn.querySelector('span:last-child').textContent = 'Copy Data for Excel';
+      }, 2000);
+    }
+
+    function toggleSideMenu() {
+      document.getElementById('side-menu-drawer').classList.toggle('hidden');
+    }
+
+    loadSettings();
+  </script>
+
+
+</body></html>

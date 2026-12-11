@@ -1,0 +1,632 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Home Dashboard — CampusMate AI</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="e2d7ec1c20c99b35===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'success': '#15803D',
+        'on-success': '#FFFFFF',
+        'success-container': '#DCFCE7',
+        'on-success-container': '#14532D',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FEF3C7',
+        'on-warning-container': '#78350F',
+        'primary-90': '#DBE1FF',
+        'primary-95': '#EEF0FF',
+        'secondary-90': '#EADDFF',
+        'secondary-95': '#F7EDFF',
+        'light-primary': '#004AC6',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#2563EB',
+        'light-on-primary-container': '#FFFFFF',
+        'light-secondary': '#712AE2',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#8A4CFC',
+        'light-on-secondary-container': '#FFFFFF',
+        'light-tertiary': '#943700',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#BC4800',
+        'light-on-tertiary-container': '#FFEDE6',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FAF8FF',
+        'light-on-background': '#191B23',
+        'light-surface': '#FAF8FF',
+        'light-surface-dim': '#D9D9E5',
+        'light-surface-bright': '#FAF8FF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F3F3FE',
+        'light-surface-container': '#EDEDF9',
+        'light-surface-container-high': '#E7E7F3',
+        'light-surface-container-highest': '#E1E2ED',
+        'light-on-surface': '#191B23',
+        'light-surface-variant': '#DFE1F4',
+        'light-on-surface-variant': '#434655',
+        'light-outline': '#737686',
+        'light-outline-variant': '#C3C6D7',
+        'light-inverse-surface': '#2E3039',
+        'light-inverse-on-surface': '#F0F0FB',
+        'light-inverse-primary': '#B4C5FF',
+        'dark-primary': '#B4C5FF',
+        'dark-on-primary': '#002A78',
+        'dark-primary-container': '#2563EB',
+        'dark-on-primary-container': '#EEEFFF',
+        'dark-secondary': '#D2BBFF',
+        'dark-on-secondary': '#3F008E',
+        'dark-secondary-container': '#6001D1',
+        'dark-on-secondary-container': '#C9AEFF',
+        'dark-tertiary': '#FFB596',
+        'dark-on-tertiary': '#581E00',
+        'dark-tertiary-container': '#BC4800',
+        'dark-on-tertiary-container': '#FFEDE6',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#11131B',
+        'dark-on-background': '#E1E2ED',
+        'dark-surface': '#11131B',
+        'dark-surface-dim': '#11131B',
+        'dark-surface-bright': '#373942',
+        'dark-surface-container-lowest': '#0C0E16',
+        'dark-surface-container-low': '#191B23',
+        'dark-surface-container': '#1D1F27',
+        'dark-surface-container-high': '#282A32',
+        'dark-surface-container-highest': '#32343D',
+        'dark-on-surface': '#E1E2ED',
+        'dark-surface-variant': '#434655',
+        'dark-on-surface-variant': '#C3C6D7',
+        'dark-outline': '#8D90A0',
+        'dark-outline-variant': '#434655',
+        'dark-inverse-surface': '#E1E2ED',
+        'dark-inverse-on-surface': '#2E3039',
+        'dark-inverse-primary': '#0053DB',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '20px',
+        'section': '24px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Red Hat Text"', 'sans-serif'],
+        'headline': ['"Red Hat Text"', 'sans-serif'],
+        'title': ['"Red Hat Text"', 'sans-serif'],
+        'body': ['"Radio Canada Big"', 'sans-serif'],
+        'label': ['"Radio Canada Big"', 'sans-serif'],
+        'mono': ['"Fira Code"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['24px', { lineHeight: '30px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['20px', { lineHeight: '26px', letterSpacing: '-0.15px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '21px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '240ms',
+        'surface-exit': '160ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@500&amp;family=Radio+Canada+Big:wght@400;500;600;700&amp;family=Red+Hat+Text:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block; width: 1em; height: 1em; line-height: 1 !important;
+      box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle;
+    }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-screen max-w-[430px] mx-auto bg-light-surface flex flex-col pb-24">
+
+    <!-- Top App Header -->
+    <header class="sticky top-0 z-30 bg-light-surface border-b border-light-outline-variant px-page-margin py-gutter-md flex items-center justify-between gap-gutter-md">
+      <div class="flex items-center gap-gutter-sm">
+        <button type="button" onclick="toggleSideMenu()" aria-label="Open feature menu" class="w-9 h-9 rounded-md bg-light-surface-container-low border border-light-outline-variant text-light-on-surface flex items-center justify-center hover:bg-primary-95 hover:text-light-primary transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">menu</span>
+        </button>
+        <div class="w-9 h-9 rounded-md bg-light-primary text-light-on-primary flex items-center justify-center">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">school</span>
+        </div>
+        <div>
+          <span class="font-headline text-title-md text-light-on-surface block" data-design-text-token="title-md">CampusMate AI</span>
+          <span class="font-body text-label-sm text-light-on-surface-variant block" data-design-text-token="label-sm">B.Tech Sem 1 · CSE</span>
+        </div>
+      </div>
+
+      <div class="flex items-center gap-gutter-sm">
+        <button id="plan-pill-btn" type="button" onclick="openPlanModal()" class="inline-flex items-center gap-gutter-xs min-h-[36px] px-gutter-md py-gutter-xs rounded-full bg-secondary-95 text-light-secondary border border-light-outline-variant hover:bg-secondary-90 transition-colors duration-state-change ease-state-change">
+          <span class="material-symbols-outlined text-[16px]" aria-hidden="true">workspace_premium</span>
+          <span id="plan-pill-label" class="font-body text-label-md" data-design-text-token="label-md">Free Plan</span>
+        </button>
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrABRH97e4_klNzvqxRSpSjFCb18LeBBVZC0mUrGlt-KLtZyLg2gPvNd2zu-AyEF4GyBzF0TZOuaEkSLYyyfvN1NJarDfHkfCi0wCThqLcRhIaFoG5eaKnoyrB_k-d2bNsKnJ-VaIEzvpjXz515dVjhSwBLn68T7yKR9q_KDJ3kvnk_V-qPAWcLnLNeruMJf3exNjegcjHdNzzXOmgPfLrmT_7XQy7DQIXG1BufBJC-gk_mDkRw" alt="Aarav Sharma" class="w-9 h-9 rounded-full object-cover border border-light-outline-variant" data-stitch-original-src="00817094c4334e45===../../images/avatar_aarav.jpg">
+      </div>
+    </header>
+
+    <!-- Main Dashboard Content -->
+    <main class="flex-1 px-page-margin pt-gutter-lg flex flex-col gap-section">
+
+      <!-- Greeting & Quick Search -->
+      <section class="flex flex-col gap-gutter-md">
+        <div class="flex items-start justify-between gap-gutter-md">
+          <div>
+            <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg-mobile" class="font-headline text-display-lg-mobile text-light-on-surface text-balance">Hey Aarav, let&#39;s prep</h1>
+            <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+              Beginner-friendly breakdowns for your Sem 1 subjects.
+            </p>
+          </div>
+          <div class="flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-success-container text-on-success-container shrink-0">
+            <span class="material-symbols-outlined text-[16px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">local_fire_department</span>
+            <span id="streak-badge" class="font-mono text-label-md tabular-nums" data-design-text-token="label-md">5d</span>
+          </div>
+        </div>
+
+        <!-- Quick Actions: Upload Notes + Ask AI -->
+        <div class="grid grid-cols-2 gap-gutter-md items-stretch">
+          <a href="../upload-notes/UploadNotes.html" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="h-full bg-light-primary text-light-on-primary rounded-lg p-gutter-lg flex flex-col justify-between gap-gutter-md hover:bg-light-primary-container transition-colors duration-state-change ease-state-change">
+            <div class="w-10 h-10 rounded-md bg-light-primary-container text-light-on-primary-container flex items-center justify-center">
+              <span class="material-symbols-outlined text-[22px]" aria-hidden="true">upload_file</span>
+            </div>
+            <div>
+              <h2 class="font-headline text-title-md text-light-on-primary" data-design-text-token="title-md">Upload Notes</h2>
+              <p class="font-body text-body-sm text-primary-95" data-design-text-token="body-sm">PDF, page or photo</p>
+            </div>
+          </a>
+
+          <button type="button" onclick="openAskModal()" data-component-id="card-interactive-2" data-component-type="card" data-component-variant="interactive" class="h-full text-left bg-light-secondary text-light-on-secondary rounded-lg p-gutter-lg flex flex-col justify-between gap-gutter-md hover:bg-light-secondary-container transition-colors duration-state-change ease-state-change">
+            <div class="w-10 h-10 rounded-md bg-light-secondary-container text-light-on-secondary-container flex items-center justify-center">
+              <span class="material-symbols-outlined text-[22px]" aria-hidden="true">auto_awesome</span>
+            </div>
+            <div>
+              <h2 class="font-headline text-title-md text-light-on-secondary" data-design-text-token="title-md">Ask AI</h2>
+              <p class="font-body text-body-sm text-secondary-95" data-design-text-token="body-sm">Simple step-by-step</p>
+            </div>
+          </button>
+        </div>
+      </section>
+
+      <!-- Exam Countdown & Daily Study Goals -->
+      <section class="flex flex-col gap-gutter-md">
+        <!-- Exam Countdown Card -->
+        <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-lg flex items-center justify-between gap-gutter-md">
+          <div class="flex items-center gap-gutter-md">
+            <div class="w-11 h-11 rounded-md bg-warning-container text-on-warning-container flex items-center justify-center shrink-0">
+              <span class="material-symbols-outlined text-[22px]" aria-hidden="true">event_upcoming</span>
+            </div>
+            <div>
+              <span class="font-body text-label-sm text-light-on-surface-variant block" data-design-text-token="label-sm">EXAM COUNTDOWN</span>
+              <h2 id="exam-title" class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">Mid-Sem: Engg. Maths I</h2>
+              <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">22 Dec · Unit 1 &amp; 2 Matrices</p>
+            </div>
+          </div>
+          <div class="text-right shrink-0">
+            <span id="exam-days" class="font-mono text-headline-md text-warning block tabular-nums" data-design-text-token="headline-md">12d</span>
+            <span class="font-body text-label-sm text-light-on-surface-variant block" data-design-text-token="label-sm">left</span>
+          </div>
+        </article>
+
+        <!-- Daily Study Goals Card -->
+        <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-lg flex flex-col gap-gutter-md">
+          <header class="flex items-center justify-between gap-gutter-sm">
+            <div>
+              <h2 class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">Daily Study Goals</h2>
+              <p id="goals-subtitle" class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">2 of 3 completed today</p>
+            </div>
+            <span id="goals-percent" class="font-mono text-label-md text-light-primary bg-primary-95 px-gutter-sm py-gutter-xs rounded-full tabular-nums" data-design-text-token="label-md">67%</span>
+          </header>
+
+          <!-- Progress Bar -->
+          <div class="w-full h-2 rounded-full bg-light-surface-container-high overflow-hidden">
+            <div id="goals-progress-bar" class="h-full rounded-full bg-light-primary transition-all duration-surface-enter" style="width: 67%;"></div>
+          </div>
+
+          <!-- Interactive Goal Checklist -->
+          <div id="goals-list" class="flex flex-col gap-gutter-sm">
+            <label class="flex items-center gap-gutter-md p-gutter-sm rounded-md bg-light-surface-container-low cursor-pointer">
+              <input type="checkbox" checked data-goal-id="g1" onchange="toggleGoal(&#39;g1&#39;)" class="w-5 h-5 rounded-sm text-light-primary border-light-outline-variant focus:ring-light-primary">
+              <span class="font-body text-body-md text-light-on-surface flex-1" data-design-text-token="body-md">Revise Matrix Rank &amp; Echelon Form</span>
+              <span class="font-body text-label-sm text-light-primary" data-design-text-token="label-sm">15m</span>
+            </label>
+            <label class="flex items-center gap-gutter-md p-gutter-sm rounded-md bg-light-surface-container-low cursor-pointer">
+              <input type="checkbox" checked data-goal-id="g2" onchange="toggleGoal(&#39;g2&#39;)" class="w-5 h-5 rounded-sm text-light-primary border-light-outline-variant focus:ring-light-primary">
+              <span class="font-body text-body-md text-light-on-surface flex-1" data-design-text-token="body-md">Solve 5 KVL circuit numericals</span>
+              <span class="font-body text-label-sm text-light-primary" data-design-text-token="label-sm">20m</span>
+            </label>
+            <label class="flex items-center gap-gutter-md p-gutter-sm rounded-md bg-light-surface-container-low cursor-pointer">
+              <input type="checkbox" data-goal-id="g3" onchange="toggleGoal(&#39;g3&#39;)" class="w-5 h-5 rounded-sm text-light-primary border-light-outline-variant focus:ring-light-primary">
+              <span class="font-body text-body-md text-light-on-surface flex-1" data-design-text-token="body-md">Upload Physics Unit 1 handwritten notes</span>
+              <span class="font-body text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">10m</span>
+            </label>
+          </div>
+        </article>
+      </section>
+
+      <!-- My Subjects -->
+      <section class="flex flex-col gap-gutter-md">
+        <div class="flex items-center justify-between">
+          <h2 class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">My Subjects</h2>
+          <span class="font-body text-label-md text-light-primary" data-design-text-token="label-md">4 Active</span>
+        </div>
+
+        <div class="grid grid-cols-2 gap-gutter-md items-stretch">
+          <a href="../upload-notes/UploadNotes.html?subject=maths" class="h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-md flex flex-col justify-between gap-gutter-md hover:bg-light-surface-container-low transition-colors duration-state-change">
+            <div class="flex items-center justify-between">
+              <span class="w-9 h-9 rounded-md bg-primary-95 text-light-primary flex items-center justify-center">
+                <span class="material-symbols-outlined text-[20px]" aria-hidden="true">functions</span>
+              </span>
+              <span class="font-mono text-label-sm text-light-primary tabular-nums" data-design-text-token="label-sm">74%</span>
+            </div>
+            <div>
+              <h3 class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">Engg. Maths I</h3>
+              <p class="font-body text-body-sm text-light-on-surface-variant tabular-nums" data-design-text-token="body-sm">12 notes · 4 formulas</p>
+            </div>
+          </a>
+
+          <a href="../upload-notes/UploadNotes.html?subject=bee" class="h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-md flex flex-col justify-between gap-gutter-md hover:bg-light-surface-container-low transition-colors duration-state-change">
+            <div class="flex items-center justify-between">
+              <span class="w-9 h-9 rounded-md bg-secondary-95 text-light-secondary flex items-center justify-center">
+                <span class="material-symbols-outlined text-[20px]" aria-hidden="true">bolt</span>
+              </span>
+              <span class="font-mono text-label-sm text-light-secondary tabular-nums" data-design-text-token="label-sm">58%</span>
+            </div>
+            <div>
+              <h3 class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">Basic Electrical</h3>
+              <p class="font-body text-body-sm text-light-on-surface-variant tabular-nums" data-design-text-token="body-sm">8 notes · 6 formulas</p>
+            </div>
+          </a>
+
+          <a href="../upload-notes/UploadNotes.html?subject=pps" class="h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-md flex flex-col justify-between gap-gutter-md hover:bg-light-surface-container-low transition-colors duration-state-change">
+            <div class="flex items-center justify-between">
+              <span class="w-9 h-9 rounded-md bg-primary-95 text-light-primary flex items-center justify-center">
+                <span class="material-symbols-outlined text-[20px]" aria-hidden="true">code</span>
+              </span>
+              <span class="font-mono text-label-sm text-light-primary tabular-nums" data-design-text-token="label-sm">82%</span>
+            </div>
+            <div>
+              <h3 class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">C Programming</h3>
+              <p class="font-body text-body-sm text-light-on-surface-variant tabular-nums" data-design-text-token="body-sm">15 notes · 9 programs</p>
+            </div>
+          </a>
+
+          <a href="../upload-notes/UploadNotes.html?subject=physics" class="h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-md flex flex-col justify-between gap-gutter-md hover:bg-light-surface-container-low transition-colors duration-state-change">
+            <div class="flex items-center justify-between">
+              <span class="w-9 h-9 rounded-md bg-secondary-95 text-light-secondary flex items-center justify-center">
+                <span class="material-symbols-outlined text-[20px]" aria-hidden="true">science</span>
+              </span>
+              <span class="font-mono text-label-sm text-light-secondary tabular-nums" data-design-text-token="label-sm">45%</span>
+            </div>
+            <div>
+              <h3 class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">Engg. Physics</h3>
+              <p class="font-body text-body-sm text-light-on-surface-variant tabular-nums" data-design-text-token="body-sm">6 notes · 5 formulas</p>
+            </div>
+          </a>
+        </div>
+      </section>
+
+      <!-- Saved Bookmarks -->
+      <section class="flex flex-col gap-gutter-md">
+        <div class="flex items-center justify-between">
+          <h2 class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">Saved Bookmarks</h2>
+          <span class="font-body text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Quick Revision</span>
+        </div>
+
+        <div class="flex flex-col gap-gutter-sm">
+          <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-md flex items-center justify-between gap-gutter-md">
+            <a href="../upload-notes/UploadNotes.html" class="flex-1 min-w-0">
+              <span class="font-body text-label-sm text-light-secondary block" data-design-text-token="label-sm">Basic Electrical · Unit 1</span>
+              <h3 class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">Kirchhoff&#39;s Voltage Law (KVL)</h3>
+              <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Step-by-step loop sign convention</p>
+            </a>
+            <button type="button" onclick="toggleBookmark(&#39;bm1&#39;, this)" aria-label="Toggle bookmark" class="w-10 h-10 rounded-full bg-primary-95 text-light-primary flex items-center justify-center shrink-0">
+              <span class="material-symbols-outlined text-[20px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">bookmark</span>
+            </button>
+          </article>
+
+          <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-md flex items-center justify-between gap-gutter-md">
+            <a href="../upload-notes/UploadNotes.html" class="flex-1 min-w-0">
+              <span class="font-body text-label-sm text-light-primary block" data-design-text-token="label-sm">Engg. Maths I · Unit 2</span>
+              <h3 class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">Eigenvalues &amp; Cayley-Hamilton</h3>
+              <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">3-step shortcut for 2x2 &amp; 3x3 matrices</p>
+            </a>
+            <button type="button" onclick="toggleBookmark(&#39;bm2&#39;, this)" aria-label="Toggle bookmark" class="w-10 h-10 rounded-full bg-primary-95 text-light-primary flex items-center justify-center shrink-0">
+              <span class="material-symbols-outlined text-[20px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">bookmark</span>
+            </button>
+          </article>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Bottom Navigation Shell -->
+    <nav aria-label="Primary navigation" class="fixed bottom-0 left-0 right-0 z-40 max-w-[430px] mx-auto bg-light-surface-container-lowest border-t border-light-outline-variant px-gutter-md py-gutter-sm grid grid-cols-4 gap-gutter-xs">
+      <a href="HomeDashboard.html" class="flex flex-col items-center justify-center gap-gutter-xs py-gutter-xs rounded-md text-light-primary bg-primary-95">
+        <span class="material-symbols-outlined text-[22px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">home</span>
+        <span class="font-body text-label-sm" data-design-text-token="label-sm">Home</span>
+      </a>
+      <a href="../upload-notes/UploadNotes.html" class="flex flex-col items-center justify-center gap-gutter-xs py-gutter-xs rounded-md text-light-on-surface-variant hover:text-light-primary">
+        <span class="material-symbols-outlined text-[22px]" aria-hidden="true">upload_file</span>
+        <span class="font-body text-label-sm" data-design-text-token="label-sm">Upload</span>
+      </a>
+      <button type="button" onclick="openAskModal()" class="flex flex-col items-center justify-center gap-gutter-xs py-gutter-xs rounded-md text-light-on-surface-variant hover:text-light-secondary">
+        <span class="material-symbols-outlined text-[22px]" aria-hidden="true">chat_bubble</span>
+        <span class="font-body text-label-sm" data-design-text-token="label-sm">Ask AI</span>
+      </button>
+      <button type="button" onclick="openPlanModal()" class="flex flex-col items-center justify-center gap-gutter-xs py-gutter-xs rounded-md text-light-on-surface-variant hover:text-light-primary">
+        <span class="material-symbols-outlined text-[22px]" aria-hidden="true">workspace_premium</span>
+        <span class="font-body text-label-sm" data-design-text-token="label-sm">Plans</span>
+      </button>
+    </nav>
+
+    <!-- Ask AI Quick Chat Modal -->
+    <div id="ask-modal" class="hidden fixed inset-0 z-50 bg-light-on-surface/40 flex items-end justify-center">
+      <div class="w-full max-w-[430px] bg-light-surface-container-lowest rounded-t-xl p-gutter-lg flex flex-col gap-gutter-md border-t border-light-outline-variant">
+        <div class="flex items-center justify-between">
+          <div class="flex items-center gap-gutter-sm">
+            <span class="w-8 h-8 rounded-full bg-secondary-95 text-light-secondary flex items-center justify-center">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">auto_awesome</span>
+            </span>
+            <div>
+              <h2 class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">CampusMate AI Tutor</h2>
+              <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Beginner-friendly doubt solver</p>
+            </div>
+          </div>
+          <button type="button" onclick="closeAskModal()" aria-label="Close AI chat" class="w-9 h-9 rounded-full bg-light-surface-container-low text-light-on-surface flex items-center justify-center">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">close</span>
+          </button>
+        </div>
+
+        <div id="chat-messages" class="max-h-60 overflow-y-auto flex flex-col gap-gutter-sm p-gutter-sm bg-light-surface-container-low rounded-md">
+          <div class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-md">
+            <span class="font-body text-label-sm text-light-secondary block mb-1" data-design-text-token="label-sm">CampusMate AI</span>
+            <p class="font-body text-body-md text-light-on-surface" data-design-text-token="body-md">Hi Aarav! Stuck on a Sem 1 topic? Ask anything in plain English—I&#39;ll explain it with zero jargon.</p>
+          </div>
+        </div>
+
+        <div class="flex flex-wrap gap-gutter-xs">
+          <button type="button" onclick="sendQuickPrompt(&#39;Explain KVL like I am a beginner&#39;)" class="px-gutter-md py-gutter-xs rounded-full bg-secondary-95 text-light-secondary border border-light-outline-variant font-body text-label-md" data-design-text-token="label-md">Explain KVL simply</button>
+          <button type="button" onclick="sendQuickPrompt(&#39;Difference between malloc and calloc in C&#39;)" class="px-gutter-md py-gutter-xs rounded-full bg-primary-95 text-light-primary border border-light-outline-variant font-body text-label-md" data-design-text-token="label-md">malloc vs calloc</button>
+        </div>
+
+        <form onsubmit="handleChatSubmit(event)" class="flex items-center gap-gutter-sm">
+          <input id="chat-input" type="text" placeholder="Ask a doubt (e.g. What is rank of matrix?)" class="flex-1 min-h-[44px] px-gutter-md rounded-md bg-light-surface-container-low border border-light-outline-variant text-body-md text-light-on-surface placeholder:text-light-on-surface-variant focus:border-light-secondary focus:outline-none focus-visible:ring-2 focus-visible:ring-light-secondary">
+          <button type="submit" class="min-h-[44px] px-gutter-lg rounded-md bg-light-secondary text-light-on-secondary font-body text-label-lg" data-design-text-token="label-lg">Ask</button>
+        </form>
+      </div>
+    </div>
+
+    <!-- Free vs Pro Subscription Modal -->
+    <div id="plan-modal" class="hidden fixed inset-0 z-50 bg-light-on-surface/40 flex items-end justify-center">
+      <div class="w-full max-w-[430px] bg-light-surface-container-lowest rounded-t-xl p-gutter-lg flex flex-col gap-gutter-md border-t border-light-outline-variant">
+        <div class="flex items-center justify-between">
+          <div>
+            <h2 class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">Choose Your Study Plan</h2>
+            <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Built for Indian engineering students</p>
+          </div>
+          <button type="button" onclick="closePlanModal()" aria-label="Close plans" class="w-9 h-9 rounded-full bg-light-surface-container-low text-light-on-surface flex items-center justify-center">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">close</span>
+          </button>
+        </div>
+
+        <div class="grid grid-cols-1 gap-gutter-md">
+          <div class="p-gutter-md rounded-lg border border-light-outline-variant bg-light-surface-container-low flex flex-col gap-gutter-xs">
+            <div class="flex items-center justify-between">
+              <h3 class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">Free Plan</h3>
+              <span class="font-mono text-label-lg text-light-on-surface tabular-nums" data-design-text-token="label-lg">₹0 / mo</span>
+            </div>
+            <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">3 note uploads/day · Step-by-step explanations · Basic formula sheets</p>
+            <button type="button" onclick="selectPlan(&#39;Free Plan&#39;)" class="mt-2 min-h-[40px] px-gutter-md rounded-md bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface font-body text-label-md" data-design-text-token="label-md">Use Free Plan</button>
+          </div>
+
+          <div class="p-gutter-md rounded-lg border-2 border-light-secondary bg-secondary-95 flex flex-col gap-gutter-xs">
+            <div class="flex items-center justify-between">
+              <div class="flex items-center gap-gutter-xs">
+                <h3 class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">CampusMate Pro</h3>
+                <span class="px-gutter-sm py-gutter-xs rounded-full bg-light-secondary text-light-on-secondary font-body text-label-sm" data-design-text-token="label-sm">Popular</span>
+              </div>
+              <span class="font-mono text-label-lg text-light-secondary tabular-nums" data-design-text-token="label-lg">₹149 / mo</span>
+            </div>
+            <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Unlimited PDF &amp; handwritten scans · Exam practice quizzes · Priority AI Tutor</p>
+            <button type="button" onclick="selectPlan(&#39;CampusMate Pro&#39;)" class="mt-2 min-h-[44px] px-gutter-md rounded-md bg-light-secondary text-light-on-secondary font-body text-label-lg" data-design-text-token="label-lg">Upgrade to Pro</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <script>
+    const STORAGE_KEY = 'campusmate_state_v1';
+    let appState = {
+      goals: { g1: true, g2: true, g3: false },
+      bookmarks: { bm1: true, bm2: true },
+      plan: 'Free Plan'
+    };
+
+    function loadState() {
+      try {
+        const raw = localStorage.getItem(STORAGE_KEY);
+        if (raw) {
+          const parsed = JSON.parse(raw);
+          appState = Object.assign(appState, parsed);
+        }
+      } catch (e) {}
+      renderGoals();
+      renderPlan();
+    }
+
+    function saveState() {
+      try {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(appState));
+      } catch (e) {}
+    }
+
+    function toggleGoal(id) {
+      appState.goals[id] = !appState.goals[id];
+      saveState();
+      renderGoals();
+    }
+
+    function renderGoals() {
+      const keys = Object.keys(appState.goals);
+      let done = 0;
+      keys.forEach((k) => {
+        const cb = document.querySelector(`input[data-goal-id="${k}"]`);
+        if (cb) cb.checked = !!appState.goals[k];
+        if (appState.goals[k]) done++;
+      });
+      const pct = Math.round((done / keys.length) * 100);
+      document.getElementById('goals-subtitle').textContent = `${done} of ${keys.length} completed today`;
+      document.getElementById('goals-percent').textContent = `${pct}%`;
+      document.getElementById('goals-progress-bar').style.width = `${pct}%`;
+    }
+
+    function toggleBookmark(id, btn) {
+      appState.bookmarks[id] = !appState.bookmarks[id];
+      saveState();
+      const icon = btn.querySelector('.material-symbols-outlined');
+      if (appState.bookmarks[id]) {
+        icon.textContent = 'bookmark';
+        icon.style.fontVariationSettings = "'FILL' 1";
+      } else {
+        icon.textContent = 'bookmark_border';
+        icon.style.fontVariationSettings = "'FILL' 0";
+      }
+    }
+
+    function renderPlan() {
+      document.getElementById('plan-pill-label').textContent = appState.plan;
+    }
+
+    function selectPlan(planName) {
+      appState.plan = planName;
+      saveState();
+      renderPlan();
+      closePlanModal();
+    }
+
+    function openAskModal() { document.getElementById('ask-modal').classList.remove('hidden'); }
+    function closeAskModal() { document.getElementById('ask-modal').classList.add('hidden'); }
+    function openPlanModal() { document.getElementById('plan-modal').classList.remove('hidden'); }
+    function closePlanModal() { document.getElementById('plan-modal').classList.add('hidden'); }
+
+    function appendChatMessage(sender, text, isAI) {
+      const box = document.getElementById('chat-messages');
+      const div = document.createElement('div');
+      div.className = isAI
+        ? 'bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-md'
+        : 'bg-primary-95 rounded-md p-gutter-md self-end';
+      div.innerHTML = `<span class="font-body text-label-sm ${isAI ? 'text-light-secondary' : 'text-light-primary'} block mb-1">${sender}</span><p class="font-body text-body-md text-light-on-surface">${text}</p>`;
+      box.appendChild(div);
+      box.scrollTop = box.scrollHeight;
+    }
+
+    function sendQuickPrompt(prompt) {
+      appendChatMessage('You', prompt, false);
+      setTimeout(() => {
+        if (prompt.includes('KVL')) {
+          appendChatMessage('CampusMate AI', 'Think of KVL like money in a loop: whatever voltage the battery gives (+V) must be spent by resistors (-IR) so the total around any closed loop equals 0.', true);
+        } else {
+          appendChatMessage('CampusMate AI', 'malloc() gives you a single uninitialized memory block (garbage values), while calloc() gives multiple blocks and sets every byte to 0.', true);
+        }
+      }, 250);
+    }
+
+    function handleChatSubmit(e) {
+      e.preventDefault();
+      const input = document.getElementById('chat-input');
+      const val = input.value.trim();
+      if (!val) return;
+      appendChatMessage('You', val, false);
+      input.value = '';
+      setTimeout(() => {
+        appendChatMessage('CampusMate AI', 'Great question! Start by identifying the known values, write the base formula, and substitute step by step. Want a 3-question practice check?', true);
+      }, 250);
+    }
+
+    loadState();
+  function toggleSideMenu() {
+    document.getElementById('side-menu-drawer').classList.toggle('hidden');
+  }
+  </script>
+
+  <!-- Three-Line Side Menu Drawer -->
+  <div id="side-menu-drawer" class="hidden fixed inset-0 z-50 flex">
+    <div onclick="toggleSideMenu()" class="fixed inset-0 bg-light-on-surface/40"></div>
+    <aside class="relative z-10 w-72 max-w-[85vw] min-h-screen bg-light-surface-container-lowest border-r border-light-outline-variant p-gutter-lg flex flex-col justify-between gap-gutter-lg">
+      <div class="flex flex-col gap-gutter-lg">
+        <div class="flex items-center justify-between">
+          <div class="flex items-center gap-gutter-sm">
+            <div class="w-8 h-8 rounded-md bg-light-primary text-light-on-primary flex items-center justify-center">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">school</span>
+            </div>
+            <span class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">CampusMate AI</span>
+          </div>
+          <button type="button" onclick="toggleSideMenu()" aria-label="Close menu" class="w-9 h-9 rounded-full bg-light-surface-container-low text-light-on-surface flex items-center justify-center">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">close</span>
+          </button>
+        </div>
+
+        <nav aria-label="All features" class="flex flex-col gap-gutter-xs">
+          <a href="../home-dashboard/HomeDashboard.html" class="flex items-center gap-gutter-md px-gutter-md py-gutter-sm rounded-md text-light-on-surface hover:bg-primary-95 hover:text-light-primary font-body text-label-lg"><span class="material-symbols-outlined text-[20px]" aria-hidden="true">home</span><span>Home Dashboard</span></a>
+          <a href="../upload-notes/UploadNotes.html" class="flex items-center gap-gutter-md px-gutter-md py-gutter-sm rounded-md text-light-on-surface hover:bg-primary-95 hover:text-light-primary font-body text-label-lg"><span class="material-symbols-outlined text-[20px]" aria-hidden="true">upload_file</span><span>Upload &amp; AI Breakdown</span></a>
+          <a href="../ask-ai/AIChatExplanation.html" class="flex items-center gap-gutter-md px-gutter-md py-gutter-sm rounded-md text-light-on-surface hover:bg-secondary-95 hover:text-light-secondary font-body text-label-lg"><span class="material-symbols-outlined text-[20px]" aria-hidden="true">chat_bubble</span><span>AI Chat Explanation</span></a>
+          <a href="../subjects/SubjectLibrary.html" class="flex items-center gap-gutter-md px-gutter-md py-gutter-sm rounded-md text-light-on-surface hover:bg-primary-95 hover:text-light-primary font-body text-label-lg"><span class="material-symbols-outlined text-[20px]" aria-hidden="true">folder_special</span><span>Subject Vault &amp; PDFs</span></a>
+          <a href="../study-tools/AIStudyToolkit.html" class="flex items-center gap-gutter-md px-gutter-md py-gutter-sm rounded-md text-light-on-surface hover:bg-secondary-95 hover:text-light-secondary font-body text-label-lg"><span class="material-symbols-outlined text-[20px]" aria-hidden="true">auto_awesome</span><span>AI Study &amp; Exam Hub</span></a>
+          <a href="../planner/StudyPlanner.html" class="flex items-center gap-gutter-md px-gutter-md py-gutter-sm rounded-md text-light-on-surface hover:bg-primary-95 hover:text-light-primary font-body text-label-lg"><span class="material-symbols-outlined text-[20px]" aria-hidden="true">calendar_month</span><span>Planner &amp; Focus Mode</span></a>
+          <a href="../plans/PlansPremium.html" class="flex items-center gap-gutter-md px-gutter-md py-gutter-sm rounded-md text-light-on-surface hover:bg-secondary-95 hover:text-light-secondary font-body text-label-lg"><span class="material-symbols-outlined text-[20px]" aria-hidden="true">workspace_premium</span><span>Plans &amp; Pro Pass</span></a>
+        </nav>
+      </div>
+
+      <div class="pt-gutter-md border-t border-light-outline-variant flex flex-col gap-gutter-xs">
+        <a href="../auth/SignInSignUp.html" class="flex items-center gap-gutter-md px-gutter-md py-gutter-sm rounded-md text-light-on-surface-variant hover:text-light-primary font-body text-label-md"><span class="material-symbols-outlined text-[18px]" aria-hidden="true">person</span><span>Student Account</span></a>
+        <a href="../owner-auth/OwnerSignIn.html" class="flex items-center gap-gutter-md px-gutter-md py-gutter-sm rounded-md text-light-on-surface-variant hover:text-light-secondary font-body text-label-md"><span class="material-symbols-outlined text-[18px]" aria-hidden="true">admin_panel_settings</span><span>Owner Console</span></a>
+      </div>
+    </aside>
+  </div>
+
+
+</body></html>

@@ -1,0 +1,6 @@
+{
+  "name": "CampusMate AI",
+  "description": "Beginner-friendly AI study companion for B.Tech Sem 1 engineering students with note breakdown, AI tutor chat, subject vault, planner, and owner console.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

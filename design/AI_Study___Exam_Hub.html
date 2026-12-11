@@ -1,0 +1,479 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI Study &amp; Exam Hub — CampusMate AI</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="e2d7ec1c20c99b35===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'success': '#15803D',
+        'on-success': '#FFFFFF',
+        'success-container': '#DCFCE7',
+        'on-success-container': '#14532D',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FEF3C7',
+        'on-warning-container': '#78350F',
+        'primary-90': '#DBE1FF',
+        'primary-95': '#EEF0FF',
+        'secondary-90': '#EADDFF',
+        'secondary-95': '#F7EDFF',
+        'light-primary': '#004AC6',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#2563EB',
+        'light-on-primary-container': '#FFFFFF',
+        'light-secondary': '#712AE2',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#8A4CFC',
+        'light-on-secondary-container': '#FFFFFF',
+        'light-tertiary': '#943700',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#BC4800',
+        'light-on-tertiary-container': '#FFEDE6',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FAF8FF',
+        'light-on-background': '#191B23',
+        'light-surface': '#FAF8FF',
+        'light-surface-dim': '#D9D9E5',
+        'light-surface-bright': '#FAF8FF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F3F3FE',
+        'light-surface-container': '#EDEDF9',
+        'light-surface-container-high': '#E7E7F3',
+        'light-surface-container-highest': '#E1E2ED',
+        'light-on-surface': '#191B23',
+        'light-surface-variant': '#DFE1F4',
+        'light-on-surface-variant': '#434655',
+        'light-outline': '#737686',
+        'light-outline-variant': '#C3C6D7',
+        'light-inverse-surface': '#2E3039',
+        'light-inverse-on-surface': '#F0F0FB',
+        'light-inverse-primary': '#B4C5FF',
+        'dark-primary': '#B4C5FF',
+        'dark-on-primary': '#002A78',
+        'dark-primary-container': '#2563EB',
+        'dark-on-primary-container': '#EEEFFF',
+        'dark-secondary': '#D2BBFF',
+        'dark-on-secondary': '#3F008E',
+        'dark-secondary-container': '#6001D1',
+        'dark-on-secondary-container': '#C9AEFF',
+        'dark-tertiary': '#FFB596',
+        'dark-on-tertiary': '#581E00',
+        'dark-tertiary-container': '#BC4800',
+        'dark-on-tertiary-container': '#FFEDE6',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#11131B',
+        'dark-on-background': '#E1E2ED',
+        'dark-surface': '#11131B',
+        'dark-surface-dim': '#11131B',
+        'dark-surface-bright': '#373942',
+        'dark-surface-container-lowest': '#0C0E16',
+        'dark-surface-container-low': '#191B23',
+        'dark-surface-container': '#1D1F27',
+        'dark-surface-container-high': '#282A32',
+        'dark-surface-container-highest': '#32343D',
+        'dark-on-surface': '#E1E2ED',
+        'dark-surface-variant': '#434655',
+        'dark-on-surface-variant': '#C3C6D7',
+        'dark-outline': '#8D90A0',
+        'dark-outline-variant': '#434655',
+        'dark-inverse-surface': '#E1E2ED',
+        'dark-inverse-on-surface': '#2E3039',
+        'dark-inverse-primary': '#0053DB',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '20px',
+        'section': '24px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Red Hat Text"', 'sans-serif'],
+        'headline': ['"Red Hat Text"', 'sans-serif'],
+        'title': ['"Red Hat Text"', 'sans-serif'],
+        'body': ['"Radio Canada Big"', 'sans-serif'],
+        'label': ['"Radio Canada Big"', 'sans-serif'],
+        'mono': ['"Fira Code"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['24px', { lineHeight: '30px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['20px', { lineHeight: '26px', letterSpacing: '-0.15px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '21px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '240ms',
+        'surface-exit': '160ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@500&amp;family=Radio+Canada+Big:wght@400;500;600;700&amp;family=Red+Hat+Text:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block; width: 1em; height: 1em; line-height: 1 !important;
+      box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle;
+    }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-screen max-w-[430px] mx-auto bg-light-surface flex flex-col pb-24">
+
+    <!-- Top App Header (Shell Parity) -->
+    <header class="sticky top-0 z-30 bg-light-surface border-b border-light-outline-variant px-page-margin py-gutter-md flex items-center justify-between gap-gutter-md">
+      <div class="flex items-center gap-gutter-sm">
+        <button type="button" onclick="toggleSideMenu()" aria-label="Open feature menu" class="w-9 h-9 rounded-md bg-light-surface-container-low border border-light-outline-variant text-light-on-surface flex items-center justify-center hover:bg-primary-95 hover:text-light-primary transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">menu</span>
+        </button>
+        <div class="w-9 h-9 rounded-md bg-light-primary text-light-on-primary flex items-center justify-center">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">school</span>
+        </div>
+        <div>
+          <span class="font-headline text-title-md text-light-on-surface block" data-design-text-token="title-md">CampusMate AI</span>
+          <span class="font-body text-label-sm text-light-on-surface-variant block" data-design-text-token="label-sm">B.Tech Sem 1 · CSE</span>
+        </div>
+      </div>
+
+      <div class="flex items-center gap-gutter-sm">
+        <a href="../plans/PlansPremium.html" class="inline-flex items-center gap-gutter-xs min-h-[36px] px-gutter-md py-gutter-xs rounded-full bg-secondary-95 text-light-secondary border border-light-outline-variant">
+          <span class="material-symbols-outlined text-[16px]" aria-hidden="true">workspace_premium</span>
+          <span id="plan-pill-label" class="font-body text-label-md" data-design-text-token="label-md">Free Plan</span>
+        </a>
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrABRH97e4_klNzvqxRSpSjFCb18LeBBVZC0mUrGlt-KLtZyLg2gPvNd2zu-AyEF4GyBzF0TZOuaEkSLYyyfvN1NJarDfHkfCi0wCThqLcRhIaFoG5eaKnoyrB_k-d2bNsKnJ-VaIEzvpjXz515dVjhSwBLn68T7yKR9q_KDJ3kvnk_V-qPAWcLnLNeruMJf3exNjegcjHdNzzXOmgPfLrmT_7XQy7DQIXG1BufBJC-gk_mDkRw" alt="Aarav Sharma" class="w-9 h-9 rounded-full object-cover border border-light-outline-variant" data-stitch-original-src="00817094c4334e45===../../images/avatar_aarav.jpg">
+      </div>
+    </header>
+
+    <!-- Main Toolkit Content -->
+    <main class="flex-1 px-page-margin pt-gutter-lg flex flex-col gap-section">
+
+      <!-- Header + Achievement XP Banner -->
+      <section class="flex flex-col gap-gutter-md">
+        <div class="flex items-start justify-between gap-gutter-sm">
+          <div>
+            <h1 class="font-headline text-headline-lg text-light-on-surface" data-design-text-token="headline-lg">Study &amp; Exam Hub</h1>
+            <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">AI prep tools, flashcards, CGPA predictor &amp; vault</p>
+          </div>
+          <a href="../planner/StudyPlanner.html" class="min-h-[36px] px-gutter-md py-gutter-xs rounded-full bg-primary-95 text-light-primary font-body text-label-md inline-flex items-center gap-gutter-xs shrink-0" data-design-text-token="label-md">
+            <span class="material-symbols-outlined text-[16px]" aria-hidden="true">calendar_month</span>
+            <span>Planner</span>
+          </a>
+        </div>
+
+        <!-- Student Achievement System Card -->
+        <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-md flex items-center justify-between gap-gutter-md">
+          <div class="flex items-center gap-gutter-md">
+            <div class="w-11 h-11 rounded-md bg-warning-container text-on-warning-container flex items-center justify-center shrink-0">
+              <span class="material-symbols-outlined text-[22px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">emoji_events</span>
+            </div>
+            <div>
+              <span class="font-body text-label-sm text-light-on-surface-variant block" data-design-text-token="label-sm">ACHIEVEMENT LEVEL 4</span>
+              <h2 class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">Circuit Starter · 1,240 XP</h2>
+              <p class="font-body text-body-sm text-light-on-surface-variant tabular-nums" data-design-text-token="body-sm">3 badges unlocked · 5-day streak</p>
+            </div>
+          </div>
+          <span class="px-gutter-sm py-gutter-xs rounded-full bg-success-container text-on-success-container font-mono text-label-sm shrink-0" data-design-text-token="label-sm">Top 15%</span>
+        </article>
+      </section>
+
+      <!-- Free Core Tools -->
+      <section class="flex flex-col gap-gutter-md">
+        <div class="flex items-center justify-between">
+          <h2 class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">Free Study Tools</h2>
+          <span class="font-body text-label-sm text-success bg-success-container px-gutter-sm py-gutter-xs rounded-full" data-design-text-token="label-sm">Included Free</span>
+        </div>
+
+        <div class="grid grid-cols-2 gap-gutter-md items-stretch">
+          <a href="../upload-notes/UploadNotes.html" class="h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-md flex flex-col justify-between gap-gutter-sm hover:bg-light-surface-container-low transition-colors duration-state-change">
+            <span class="w-9 h-9 rounded-md bg-primary-95 text-light-primary flex items-center justify-center">
+              <span class="material-symbols-outlined text-[20px]" aria-hidden="true">calculate</span>
+            </span>
+            <div>
+              <h3 class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">Step-by-Step Solver</h3>
+              <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Break down any numerical</p>
+            </div>
+          </a>
+
+          <a href="../subjects/SubjectLibrary.html" class="h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-md flex flex-col justify-between gap-gutter-sm hover:bg-light-surface-container-low transition-colors duration-state-change">
+            <span class="w-9 h-9 rounded-md bg-primary-95 text-light-primary flex items-center justify-center">
+              <span class="material-symbols-outlined text-[20px]" aria-hidden="true">folder_special</span>
+            </span>
+            <div>
+              <h3 class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">College Doc Vault</h3>
+              <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">ID, hall ticket &amp; PDFs</p>
+            </div>
+          </a>
+        </div>
+
+        <!-- Weak Topic Detector -->
+        <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-lg flex flex-col gap-gutter-md">
+          <div class="flex items-center justify-between gap-gutter-sm">
+            <div class="flex items-center gap-gutter-sm">
+              <span class="material-symbols-outlined text-warning text-[20px]" aria-hidden="true">troubleshoot</span>
+              <h3 class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">Weak Topic Detector</h3>
+            </div>
+            <span class="font-body text-label-sm text-on-warning-container bg-warning-container px-gutter-sm py-gutter-xs rounded-full" data-design-text-token="label-sm">2 Topics</span>
+          </div>
+
+          <div class="flex flex-col gap-gutter-sm">
+            <div class="flex items-center justify-between p-gutter-sm rounded-md bg-light-surface-container-low">
+              <div>
+                <span class="font-headline text-label-lg text-light-on-surface block" data-design-text-token="label-lg">Thevenin&#39;s Theorem</span>
+                <span class="font-body text-body-sm text-light-on-surface-variant tabular-nums" data-design-text-token="body-sm">Basic Electrical · 42% quiz accuracy</span>
+              </div>
+              <a href="../ask-ai/AIChatExplanation.html" class="px-gutter-md py-gutter-xs rounded-full bg-light-primary text-light-on-primary font-body text-label-sm" data-design-text-token="label-sm">Revise</a>
+            </div>
+            <div class="flex items-center justify-between p-gutter-sm rounded-md bg-light-surface-container-low">
+              <div>
+                <span class="font-headline text-label-lg text-light-on-surface block" data-design-text-token="label-lg">Cayley-Hamilton Theorem</span>
+                <span class="font-body text-body-sm text-light-on-surface-variant tabular-nums" data-design-text-token="body-sm">Engg. Maths I · 51% quiz accuracy</span>
+              </div>
+              <a href="../ask-ai/AIChatExplanation.html" class="px-gutter-md py-gutter-xs rounded-full bg-light-primary text-light-on-primary font-body text-label-sm" data-design-text-token="label-sm">Revise</a>
+            </div>
+          </div>
+        </article>
+      </section>
+
+      <!-- CampusMate Pro Premium Features -->
+      <section class="flex flex-col gap-gutter-md">
+        <div class="flex items-center justify-between">
+          <h2 class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">CampusMate Pro Tools</h2>
+          <span id="pro-status-chip" class="font-body text-label-sm text-light-secondary bg-secondary-95 px-gutter-sm py-gutter-xs rounded-full" data-design-text-token="label-sm">Pro</span>
+        </div>
+
+        <!-- Automatic Flashcard Generator (Interactive) -->
+        <article class="bg-secondary-95 border border-light-secondary rounded-lg p-gutter-lg flex flex-col gap-gutter-md">
+          <div class="flex items-center justify-between gap-gutter-sm">
+            <div class="flex items-center gap-gutter-xs">
+              <span class="material-symbols-outlined text-light-secondary text-[20px]" aria-hidden="true">style</span>
+              <h3 class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">Auto Flashcard Generator</h3>
+            </div>
+            <span class="px-gutter-sm py-gutter-xs rounded-full bg-light-secondary text-light-on-secondary font-body text-label-sm" data-design-text-token="label-sm">Pro</span>
+          </div>
+
+          <button type="button" onclick="flipFlashcard()" class="w-full text-left bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-md flex flex-col gap-gutter-xs hover:bg-light-surface-container-low transition-colors duration-state-change">
+            <span id="fc-side-label" class="font-body text-label-sm text-light-secondary" data-design-text-token="label-sm">QUESTION · TAP TO FLIP</span>
+            <p id="fc-text" class="font-body text-body-md text-light-on-surface" data-design-text-token="body-md">State Kirchhoff&#39;s Voltage Law (KVL) in one simple sentence.</p>
+          </button>
+        </article>
+
+        <!-- CGPA & Marks Predictor (Interactive) -->
+        <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-lg flex flex-col gap-gutter-md">
+          <div class="flex items-center justify-between gap-gutter-sm">
+            <div class="flex items-center gap-gutter-xs">
+              <span class="material-symbols-outlined text-light-secondary text-[20px]" aria-hidden="true">trending_up</span>
+              <h3 class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">CGPA &amp; Marks Predictor</h3>
+            </div>
+            <span class="px-gutter-sm py-gutter-xs rounded-full bg-secondary-95 text-light-secondary font-body text-label-sm" data-design-text-token="label-sm">Pro</span>
+          </div>
+
+          <div class="flex items-center justify-between bg-light-surface-container-low p-gutter-md rounded-md">
+            <div>
+              <span class="font-body text-label-sm text-light-on-surface-variant block" data-design-text-token="label-sm">PROJECTED SEM 1 SGPA</span>
+              <span id="cgpa-output" class="font-mono text-headline-md text-light-primary tabular-nums" data-design-text-token="headline-md">8.4</span>
+            </div>
+            <div class="text-right">
+              <span class="font-body text-label-sm text-light-on-surface-variant block" data-design-text-token="label-sm">AVG SCORE</span>
+              <span id="marks-output" class="font-mono text-title-md text-light-on-surface tabular-nums" data-design-text-token="title-md">79%</span>
+            </div>
+          </div>
+
+          <label class="flex flex-col gap-gutter-xs">
+            <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Slide expected average marks across 4 subjects:</span>
+            <input id="marks-slider" type="range" min="45" max="98" value="79" oninput="updateCGPA(this.value)" class="w-full accent-light-secondary">
+          </label>
+        </article>
+
+        <!-- Pro Suite Grid: AI Mock Test, PDF to Exam Prep, Talk to AI Teacher, Personal Exam Mode -->
+        <div class="grid grid-cols-2 gap-gutter-md items-stretch">
+          <a href="../upload-notes/UploadNotes.html" class="h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-md flex flex-col justify-between gap-gutter-sm">
+            <div class="flex items-center justify-between">
+              <span class="material-symbols-outlined text-light-secondary text-[22px]" aria-hidden="true">quiz</span>
+              <span class="font-body text-label-sm text-light-secondary bg-secondary-95 px-gutter-sm py-gutter-xs rounded-full" data-design-text-token="label-sm">Pro</span>
+            </div>
+            <div>
+              <h3 class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">AI Mock Test</h3>
+              <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Timed PYQ &amp; MCQ sets</p>
+            </div>
+          </a>
+
+          <a href="../upload-notes/UploadNotes.html" class="h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-md flex flex-col justify-between gap-gutter-sm">
+            <div class="flex items-center justify-between">
+              <span class="material-symbols-outlined text-light-secondary text-[22px]" aria-hidden="true">picture_as_pdf</span>
+              <span class="font-body text-label-sm text-light-secondary bg-secondary-95 px-gutter-sm py-gutter-xs rounded-full" data-design-text-token="label-sm">Pro</span>
+            </div>
+            <div>
+              <h3 class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">PDF to Exam Prep</h3>
+              <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Full unit crash pack</p>
+            </div>
+          </a>
+
+          <a href="../ask-ai/AIChatExplanation.html" class="h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-md flex flex-col justify-between gap-gutter-sm">
+            <div class="flex items-center justify-between">
+              <span class="material-symbols-outlined text-light-secondary text-[22px]" aria-hidden="true">record_voice_over</span>
+              <span class="font-body text-label-sm text-light-secondary bg-secondary-95 px-gutter-sm py-gutter-xs rounded-full" data-design-text-token="label-sm">Pro</span>
+            </div>
+            <div>
+              <h3 class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">Talk to AI Teacher</h3>
+              <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Voice doubt sessions</p>
+            </div>
+          </a>
+
+          <a href="../plans/PlansPremium.html" class="h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-md flex flex-col justify-between gap-gutter-sm">
+            <div class="flex items-center justify-between">
+              <span class="material-symbols-outlined text-light-secondary text-[22px]" aria-hidden="true">shield</span>
+              <span class="font-body text-label-sm text-light-secondary bg-secondary-95 px-gutter-sm py-gutter-xs rounded-full" data-design-text-token="label-sm">Pro</span>
+            </div>
+            <div>
+              <h3 class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">Personal Exam Mode</h3>
+              <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">24h cram blueprint</p>
+            </div>
+          </a>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Bottom Navigation Shell -->
+    <nav aria-label="Primary navigation" class="fixed bottom-0 left-0 right-0 z-40 max-w-[430px] mx-auto bg-light-surface-container-lowest border-t border-light-outline-variant px-gutter-md py-gutter-sm grid grid-cols-4 gap-gutter-xs">
+      <a href="../home-dashboard/HomeDashboard.html" class="flex flex-col items-center justify-center gap-gutter-xs py-gutter-xs rounded-md text-light-on-surface-variant hover:text-light-primary">
+        <span class="material-symbols-outlined text-[22px]" aria-hidden="true">home</span>
+        <span class="font-body text-label-sm" data-design-text-token="label-sm">Home</span>
+      </a>
+      <a href="../upload-notes/UploadNotes.html" class="flex flex-col items-center justify-center gap-gutter-xs py-gutter-xs rounded-md text-light-on-surface-variant hover:text-light-primary">
+        <span class="material-symbols-outlined text-[22px]" aria-hidden="true">upload_file</span>
+        <span class="font-body text-label-sm" data-design-text-token="label-sm">Upload</span>
+      </a>
+      <a href="../ask-ai/AIChatExplanation.html" class="flex flex-col items-center justify-center gap-gutter-xs py-gutter-xs rounded-md text-light-on-surface-variant hover:text-light-secondary">
+        <span class="material-symbols-outlined text-[22px]" aria-hidden="true">chat_bubble</span>
+        <span class="font-body text-label-sm" data-design-text-token="label-sm">Ask AI</span>
+      </a>
+      <a href="../plans/PlansPremium.html" class="flex flex-col items-center justify-center gap-gutter-xs py-gutter-xs rounded-md text-light-on-surface-variant hover:text-light-primary">
+        <span class="material-symbols-outlined text-[22px]" aria-hidden="true">workspace_premium</span>
+        <span class="font-body text-label-sm" data-design-text-token="label-sm">Plans</span>
+      </a>
+    </nav>
+
+  </div>
+
+  <script>
+    const STORAGE_KEY = 'campusmate_state_v1';
+    let flipped = false;
+
+    try {
+      const raw = localStorage.getItem(STORAGE_KEY);
+      if (raw) {
+        const parsed = JSON.parse(raw);
+        if (parsed.plan) {
+          document.getElementById('plan-pill-label').textContent = parsed.plan;
+          if (parsed.plan === 'CampusMate Pro') {
+            document.getElementById('pro-status-chip').textContent = 'Unlocked';
+          }
+        }
+      }
+    } catch (e) {}
+
+    function flipFlashcard() {
+      flipped = !flipped;
+      const label = document.getElementById('fc-side-label');
+      const text = document.getElementById('fc-text');
+      if (flipped) {
+        label.textContent = 'ANSWER · TAP TO FLIP';
+        text.textContent = 'In any closed electrical loop, the sum of all voltage rises equals the sum of all voltage drops (Σ V = 0).';
+      } else {
+        label.textContent = 'QUESTION · TAP TO FLIP';
+        text.textContent = "State Kirchhoff's Voltage Law (KVL) in one simple sentence.";
+      }
+    }
+
+    function updateCGPA(val) {
+      const marks = parseInt(val, 10);
+      const sgpa = Math.min(10, Math.max(4, (marks / 10) + 0.5)).toFixed(1);
+      document.getElementById('marks-output').textContent = `${marks}%`;
+      document.getElementById('cgpa-output').textContent = sgpa;
+    }
+  function toggleSideMenu() {
+    document.getElementById('side-menu-drawer').classList.toggle('hidden');
+  }
+  </script>
+
+  <!-- Three-Line Side Menu Drawer -->
+  <div id="side-menu-drawer" class="hidden fixed inset-0 z-50 flex">
+    <div onclick="toggleSideMenu()" class="fixed inset-0 bg-light-on-surface/40"></div>
+    <aside class="relative z-10 w-72 max-w-[85vw] min-h-screen bg-light-surface-container-lowest border-r border-light-outline-variant p-gutter-lg flex flex-col justify-between gap-gutter-lg">
+      <div class="flex flex-col gap-gutter-lg">
+        <div class="flex items-center justify-between">
+          <div class="flex items-center gap-gutter-sm">
+            <div class="w-8 h-8 rounded-md bg-light-primary text-light-on-primary flex items-center justify-center">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">school</span>
+            </div>
+            <span class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">CampusMate AI</span>
+          </div>
+          <button type="button" onclick="toggleSideMenu()" aria-label="Close menu" class="w-9 h-9 rounded-full bg-light-surface-container-low text-light-on-surface flex items-center justify-center">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">close</span>
+          </button>
+        </div>
+
+        <nav aria-label="All features" class="flex flex-col gap-gutter-xs">
+          <a href="../home-dashboard/HomeDashboard.html" class="flex items-center gap-gutter-md px-gutter-md py-gutter-sm rounded-md text-light-on-surface hover:bg-primary-95 hover:text-light-primary font-body text-label-lg"><span class="material-symbols-outlined text-[20px]" aria-hidden="true">home</span><span>Home Dashboard</span></a>
+          <a href="../upload-notes/UploadNotes.html" class="flex items-center gap-gutter-md px-gutter-md py-gutter-sm rounded-md text-light-on-surface hover:bg-primary-95 hover:text-light-primary font-body text-label-lg"><span class="material-symbols-outlined text-[20px]" aria-hidden="true">upload_file</span><span>Upload &amp; AI Breakdown</span></a>
+          <a href="../ask-ai/AIChatExplanation.html" class="flex items-center gap-gutter-md px-gutter-md py-gutter-sm rounded-md text-light-on-surface hover:bg-secondary-95 hover:text-light-secondary font-body text-label-lg"><span class="material-symbols-outlined text-[20px]" aria-hidden="true">chat_bubble</span><span>AI Chat Explanation</span></a>
+          <a href="../subjects/SubjectLibrary.html" class="flex items-center gap-gutter-md px-gutter-md py-gutter-sm rounded-md text-light-on-surface hover:bg-primary-95 hover:text-light-primary font-body text-label-lg"><span class="material-symbols-outlined text-[20px]" aria-hidden="true">folder_special</span><span>Subject Vault &amp; PDFs</span></a>
+          <a href="../study-tools/AIStudyToolkit.html" class="flex items-center gap-gutter-md px-gutter-md py-gutter-sm rounded-md text-light-on-surface hover:bg-secondary-95 hover:text-light-secondary font-body text-label-lg"><span class="material-symbols-outlined text-[20px]" aria-hidden="true">auto_awesome</span><span>AI Study &amp; Exam Hub</span></a>
+          <a href="../planner/StudyPlanner.html" class="flex items-center gap-gutter-md px-gutter-md py-gutter-sm rounded-md text-light-on-surface hover:bg-primary-95 hover:text-light-primary font-body text-label-lg"><span class="material-symbols-outlined text-[20px]" aria-hidden="true">calendar_month</span><span>Planner &amp; Focus Mode</span></a>
+          <a href="../plans/PlansPremium.html" class="flex items-center gap-gutter-md px-gutter-md py-gutter-sm rounded-md text-light-on-surface hover:bg-secondary-95 hover:text-light-secondary font-body text-label-lg"><span class="material-symbols-outlined text-[20px]" aria-hidden="true">workspace_premium</span><span>Plans &amp; Pro Pass</span></a>
+        </nav>
+      </div>
+
+      <div class="pt-gutter-md border-t border-light-outline-variant flex flex-col gap-gutter-xs">
+        <a href="../auth/SignInSignUp.html" class="flex items-center gap-gutter-md px-gutter-md py-gutter-sm rounded-md text-light-on-surface-variant hover:text-light-primary font-body text-label-md"><span class="material-symbols-outlined text-[18px]" aria-hidden="true">person</span><span>Student Account</span></a>
+        <a href="../owner-auth/OwnerSignIn.html" class="flex items-center gap-gutter-md px-gutter-md py-gutter-sm rounded-md text-light-on-surface-variant hover:text-light-secondary font-body text-label-md"><span class="material-symbols-outlined text-[18px]" aria-hidden="true">admin_panel_settings</span><span>Owner Console</span></a>
+      </div>
+    </aside>
+  </div>
+
+
+</body></html>

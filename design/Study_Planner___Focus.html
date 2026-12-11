@@ -1,0 +1,477 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Study Planner &amp; Focus — CampusMate AI</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="e2d7ec1c20c99b35===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'success': '#15803D',
+        'on-success': '#FFFFFF',
+        'success-container': '#DCFCE7',
+        'on-success-container': '#14532D',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FEF3C7',
+        'on-warning-container': '#78350F',
+        'primary-90': '#DBE1FF',
+        'primary-95': '#EEF0FF',
+        'secondary-90': '#EADDFF',
+        'secondary-95': '#F7EDFF',
+        'light-primary': '#004AC6',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#2563EB',
+        'light-on-primary-container': '#FFFFFF',
+        'light-secondary': '#712AE2',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#8A4CFC',
+        'light-on-secondary-container': '#FFFFFF',
+        'light-tertiary': '#943700',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#BC4800',
+        'light-on-tertiary-container': '#FFEDE6',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FAF8FF',
+        'light-on-background': '#191B23',
+        'light-surface': '#FAF8FF',
+        'light-surface-dim': '#D9D9E5',
+        'light-surface-bright': '#FAF8FF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F3F3FE',
+        'light-surface-container': '#EDEDF9',
+        'light-surface-container-high': '#E7E7F3',
+        'light-surface-container-highest': '#E1E2ED',
+        'light-on-surface': '#191B23',
+        'light-surface-variant': '#DFE1F4',
+        'light-on-surface-variant': '#434655',
+        'light-outline': '#737686',
+        'light-outline-variant': '#C3C6D7',
+        'light-inverse-surface': '#2E3039',
+        'light-inverse-on-surface': '#F0F0FB',
+        'light-inverse-primary': '#B4C5FF',
+        'dark-primary': '#B4C5FF',
+        'dark-on-primary': '#002A78',
+        'dark-primary-container': '#2563EB',
+        'dark-on-primary-container': '#EEEFFF',
+        'dark-secondary': '#D2BBFF',
+        'dark-on-secondary': '#3F008E',
+        'dark-secondary-container': '#6001D1',
+        'dark-on-secondary-container': '#C9AEFF',
+        'dark-tertiary': '#FFB596',
+        'dark-on-tertiary': '#581E00',
+        'dark-tertiary-container': '#BC4800',
+        'dark-on-tertiary-container': '#FFEDE6',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#11131B',
+        'dark-on-background': '#E1E2ED',
+        'dark-surface': '#11131B',
+        'dark-surface-dim': '#11131B',
+        'dark-surface-bright': '#373942',
+        'dark-surface-container-lowest': '#0C0E16',
+        'dark-surface-container-low': '#191B23',
+        'dark-surface-container': '#1D1F27',
+        'dark-surface-container-high': '#282A32',
+        'dark-surface-container-highest': '#32343D',
+        'dark-on-surface': '#E1E2ED',
+        'dark-surface-variant': '#434655',
+        'dark-on-surface-variant': '#C3C6D7',
+        'dark-outline': '#8D90A0',
+        'dark-outline-variant': '#434655',
+        'dark-inverse-surface': '#E1E2ED',
+        'dark-inverse-on-surface': '#2E3039',
+        'dark-inverse-primary': '#0053DB',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '20px',
+        'section': '24px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Red Hat Text"', 'sans-serif'],
+        'headline': ['"Red Hat Text"', 'sans-serif'],
+        'title': ['"Red Hat Text"', 'sans-serif'],
+        'body': ['"Radio Canada Big"', 'sans-serif'],
+        'label': ['"Radio Canada Big"', 'sans-serif'],
+        'mono': ['"Fira Code"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['24px', { lineHeight: '30px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['20px', { lineHeight: '26px', letterSpacing: '-0.15px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '21px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '240ms',
+        'surface-exit': '160ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@500&amp;family=Radio+Canada+Big:wght@400;500;600;700&amp;family=Red+Hat+Text:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block; width: 1em; height: 1em; line-height: 1 !important;
+      box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle;
+    }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-screen max-w-[430px] mx-auto bg-light-surface flex flex-col pb-24">
+
+    <!-- Top App Header (Shell Parity) -->
+    <header class="sticky top-0 z-30 bg-light-surface border-b border-light-outline-variant px-page-margin py-gutter-md flex items-center justify-between gap-gutter-md">
+      <div class="flex items-center gap-gutter-sm">
+        <button type="button" onclick="toggleSideMenu()" aria-label="Open feature menu" class="w-9 h-9 rounded-md bg-light-surface-container-low border border-light-outline-variant text-light-on-surface flex items-center justify-center hover:bg-primary-95 hover:text-light-primary transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">menu</span>
+        </button>
+        <div class="w-9 h-9 rounded-md bg-light-primary text-light-on-primary flex items-center justify-center">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">school</span>
+        </div>
+        <div>
+          <span class="font-headline text-title-md text-light-on-surface block" data-design-text-token="title-md">CampusMate AI</span>
+          <span class="font-body text-label-sm text-light-on-surface-variant block" data-design-text-token="label-sm">B.Tech Sem 1 · CSE</span>
+        </div>
+      </div>
+
+      <div class="flex items-center gap-gutter-sm">
+        <a href="../plans/PlansPremium.html" class="inline-flex items-center gap-gutter-xs min-h-[36px] px-gutter-md py-gutter-xs rounded-full bg-secondary-95 text-light-secondary border border-light-outline-variant">
+          <span class="material-symbols-outlined text-[16px]" aria-hidden="true">workspace_premium</span>
+          <span id="plan-pill-label" class="font-body text-label-md" data-design-text-token="label-md">Free Plan</span>
+        </a>
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrABRH97e4_klNzvqxRSpSjFCb18LeBBVZC0mUrGlt-KLtZyLg2gPvNd2zu-AyEF4GyBzF0TZOuaEkSLYyyfvN1NJarDfHkfCi0wCThqLcRhIaFoG5eaKnoyrB_k-d2bNsKnJ-VaIEzvpjXz515dVjhSwBLn68T7yKR9q_KDJ3kvnk_V-qPAWcLnLNeruMJf3exNjegcjHdNzzXOmgPfLrmT_7XQy7DQIXG1BufBJC-gk_mDkRw" alt="Aarav Sharma" class="w-9 h-9 rounded-full object-cover border border-light-outline-variant" data-stitch-original-src="00817094c4334e45===../../images/avatar_aarav.jpg">
+      </div>
+    </header>
+
+    <!-- Main Planner Content -->
+    <main class="flex-1 px-page-margin pt-gutter-lg flex flex-col gap-section">
+
+      <!-- Title & Mode Tabs -->
+      <section class="flex flex-col gap-gutter-md">
+        <div>
+          <h1 class="font-headline text-headline-lg text-light-on-surface" data-design-text-token="headline-lg">Planner &amp; Focus</h1>
+          <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Smart timetable, assignments, habits &amp; Pomodoro focus</p>
+        </div>
+
+        <div role="tablist" aria-label="Planner Views" class="grid grid-cols-3 gap-gutter-xs bg-light-surface-container-low p-gutter-xs rounded-md border border-light-outline-variant">
+          <button type="button" role="tab" aria-selected="true" data-tab="tasks" onclick="switchPlannerTab(&#39;tasks&#39;)" class="py-gutter-sm px-gutter-xs rounded-sm bg-light-primary text-light-on-primary font-body text-label-sm text-center transition-colors duration-state-change" data-design-text-token="label-sm">Tasks &amp; Lab</button>
+          <button type="button" role="tab" aria-selected="false" data-tab="timetable" onclick="switchPlannerTab(&#39;timetable&#39;)" class="py-gutter-sm px-gutter-xs rounded-sm text-light-on-surface-variant font-body text-label-sm text-center transition-colors duration-state-change" data-design-text-token="label-sm">Timetable</button>
+          <button type="button" role="tab" aria-selected="false" data-tab="focus" onclick="switchPlannerTab(&#39;focus&#39;)" class="py-gutter-sm px-gutter-xs rounded-sm text-light-on-surface-variant font-body text-label-sm text-center transition-colors duration-state-change" data-design-text-token="label-sm">Focus &amp; Habits</button>
+        </div>
+      </section>
+
+      <!-- Panel 1: To-Do Tasks, Reminders & Assignment Tracker -->
+      <section id="panel-tasks" role="tabpanel" class="flex flex-col gap-gutter-md">
+        <form onsubmit="addTask(event)" class="flex items-center gap-gutter-sm">
+          <input id="task-input" type="text" placeholder="Add assignment, tutorial, or reminder..." aria-label="New task or assignment" class="flex-1 min-h-[44px] px-gutter-md rounded-md bg-light-surface-container-lowest border border-light-outline-variant text-body-md text-light-on-surface placeholder:text-light-on-surface-variant focus:border-light-primary focus:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+          <button type="submit" class="min-h-[44px] px-gutter-lg rounded-md bg-light-primary text-light-on-primary hover:bg-light-primary-container font-body text-label-lg shrink-0" data-design-text-token="label-lg">Add</button>
+        </form>
+
+        <div id="tasks-list" class="flex flex-col gap-gutter-sm">
+          <!-- Rendered by JS -->
+        </div>
+      </section>
+
+      <!-- Panel 2: Study Planner Calendar & Smart Timetable -->
+      <section id="panel-timetable" role="tabpanel" class="hidden flex flex-col gap-gutter-md">
+        <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-md flex flex-col gap-gutter-md">
+          <div class="flex items-center justify-between">
+            <h2 class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">December 2026</h2>
+            <span class="px-gutter-sm py-gutter-xs rounded-full bg-secondary-95 text-light-secondary font-body text-label-sm" data-design-text-token="label-sm">Smart Timetable · Pro</span>
+          </div>
+
+          <!-- Week Strip -->
+          <div class="grid grid-cols-5 gap-gutter-xs text-center">
+            <div class="p-gutter-sm rounded-md bg-light-surface-container-low">
+              <span class="font-body text-label-sm text-light-on-surface-variant block" data-design-text-token="label-sm">Mon</span>
+              <span class="font-mono text-title-md text-light-on-surface tabular-nums" data-design-text-token="title-md">14</span>
+            </div>
+            <div class="p-gutter-sm rounded-md bg-light-primary text-light-on-primary">
+              <span class="font-body text-label-sm text-primary-95 block" data-design-text-token="label-sm">Tue</span>
+              <span class="font-mono text-title-md text-light-on-primary tabular-nums" data-design-text-token="title-md">15</span>
+            </div>
+            <div class="p-gutter-sm rounded-md bg-light-surface-container-low">
+              <span class="font-body text-label-sm text-light-on-surface-variant block" data-design-text-token="label-sm">Wed</span>
+              <span class="font-mono text-title-md text-light-on-surface tabular-nums" data-design-text-token="title-md">16</span>
+            </div>
+            <div class="p-gutter-sm rounded-md bg-light-surface-container-low">
+              <span class="font-body text-label-sm text-light-on-surface-variant block" data-design-text-token="label-sm">Thu</span>
+              <span class="font-mono text-title-md text-light-on-surface tabular-nums" data-design-text-token="title-md">17</span>
+            </div>
+            <div class="p-gutter-sm rounded-md bg-light-surface-container-low">
+              <span class="font-body text-label-sm text-light-on-surface-variant block" data-design-text-token="label-sm">Fri</span>
+              <span class="font-mono text-title-md text-light-on-surface tabular-nums" data-design-text-token="title-md">18</span>
+            </div>
+          </div>
+
+          <!-- Day Schedule Blocks -->
+          <div class="flex flex-col gap-gutter-sm">
+            <div class="p-gutter-sm rounded-md bg-primary-95 flex items-center justify-between">
+              <div>
+                <span class="font-headline text-title-md text-light-on-surface block" data-design-text-token="title-md">Engg. Maths I · Matrices</span>
+                <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">AI Recommended Revision</span>
+              </div>
+              <span class="font-mono text-label-md text-light-primary tabular-nums" data-design-text-token="label-md">06:30 PM</span>
+            </div>
+
+            <div class="p-gutter-sm rounded-md bg-secondary-95 flex items-center justify-between">
+              <div>
+                <span class="font-headline text-title-md text-light-on-surface block" data-design-text-token="title-md">Basic Electrical Lab Prep</span>
+                <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">KVL &amp; KCL Circuit Check</span>
+              </div>
+              <span class="font-mono text-label-md text-light-secondary tabular-nums" data-design-text-token="label-md">08:00 PM</span>
+            </div>
+          </div>
+        </article>
+      </section>
+
+      <!-- Panel 3: Focus Mode Timer & Daily Habits -->
+      <section id="panel-focus" role="tabpanel" class="hidden flex flex-col gap-gutter-md">
+        <!-- Focus Mode Pomodoro Card -->
+        <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-lg flex flex-col items-center text-center gap-gutter-md">
+          <span class="px-gutter-md py-gutter-xs rounded-full bg-primary-95 text-light-primary font-body text-label-sm" data-design-text-token="label-sm">DISTRACTION-FREE FOCUS MODE</span>
+          <span id="focus-timer" class="font-mono text-display-lg-mobile text-light-on-surface tabular-nums" data-design-text-token="display-lg-mobile">25:00</span>
+          <div class="flex items-center gap-gutter-sm">
+            <button type="button" id="focus-toggle-btn" onclick="toggleFocusTimer()" class="min-h-[44px] px-gutter-xl py-gutter-sm rounded-md bg-light-primary text-light-on-primary font-body text-label-lg" data-design-text-token="label-lg">Start Focus</button>
+            <button type="button" onclick="resetFocusTimer()" class="min-h-[44px] px-gutter-lg py-gutter-sm rounded-md bg-light-surface-container-low border border-light-outline-variant text-light-on-surface font-body text-label-lg" data-design-text-token="label-lg">Reset</button>
+          </div>
+        </article>
+
+        <!-- Daily Habits -->
+        <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-lg flex flex-col gap-gutter-sm">
+          <h2 class="font-headline text-title-md text-light-on-surface mb-1" data-design-text-token="title-md">Daily Study Habits</h2>
+          <label class="flex items-center justify-between p-gutter-sm rounded-md bg-light-surface-container-low cursor-pointer">
+            <span class="font-body text-body-md text-light-on-surface" data-design-text-token="body-md">30 min Maths problem practice</span>
+            <input type="checkbox" checked class="w-5 h-5 rounded-sm text-light-primary border-light-outline-variant focus:ring-light-primary">
+          </label>
+          <label class="flex items-center justify-between p-gutter-sm rounded-md bg-light-surface-container-low cursor-pointer">
+            <span class="font-body text-body-md text-light-on-surface" data-design-text-token="body-md">Revise 5 key formulas before bed</span>
+            <input type="checkbox" class="w-5 h-5 rounded-sm text-light-primary border-light-outline-variant focus:ring-light-primary">
+          </label>
+        </article>
+      </section>
+
+    </main>
+
+    <!-- Bottom Navigation Shell -->
+    <nav aria-label="Primary navigation" class="fixed bottom-0 left-0 right-0 z-40 max-w-[430px] mx-auto bg-light-surface-container-lowest border-t border-light-outline-variant px-gutter-md py-gutter-sm grid grid-cols-4 gap-gutter-xs">
+      <a href="../home-dashboard/HomeDashboard.html" class="flex flex-col items-center justify-center gap-gutter-xs py-gutter-xs rounded-md text-light-on-surface-variant hover:text-light-primary">
+        <span class="material-symbols-outlined text-[22px]" aria-hidden="true">home</span>
+        <span class="font-body text-label-sm" data-design-text-token="label-sm">Home</span>
+      </a>
+      <a href="../upload-notes/UploadNotes.html" class="flex flex-col items-center justify-center gap-gutter-xs py-gutter-xs rounded-md text-light-on-surface-variant hover:text-light-primary">
+        <span class="material-symbols-outlined text-[22px]" aria-hidden="true">upload_file</span>
+        <span class="font-body text-label-sm" data-design-text-token="label-sm">Upload</span>
+      </a>
+      <a href="../ask-ai/AIChatExplanation.html" class="flex flex-col items-center justify-center gap-gutter-xs py-gutter-xs rounded-md text-light-on-surface-variant hover:text-light-secondary">
+        <span class="material-symbols-outlined text-[22px]" aria-hidden="true">chat_bubble</span>
+        <span class="font-body text-label-sm" data-design-text-token="label-sm">Ask AI</span>
+      </a>
+      <a href="../plans/PlansPremium.html" class="flex flex-col items-center justify-center gap-gutter-xs py-gutter-xs rounded-md text-light-on-surface-variant hover:text-light-primary">
+        <span class="material-symbols-outlined text-[22px]" aria-hidden="true">workspace_premium</span>
+        <span class="font-body text-label-sm" data-design-text-token="label-sm">Plans</span>
+      </a>
+    </nav>
+
+  </div>
+
+  <script>
+    const STORAGE_KEY = 'campusmate_state_v1';
+    const TASKS_KEY = 'campusmate_tasks_v1';
+    let tasks = [
+      { id: 't1', title: 'BEE Tutorial Sheet 2 (KVL & KCL)', due: 'Tomorrow · 10:00 AM', done: false, reminder: true },
+      { id: 't2', title: 'C Lab Record: Arrays & Pointers', due: 'Thu · 02:00 PM', done: true, reminder: false },
+      { id: 't3', title: 'Maths Assignment 1 Submission', due: 'Fri · 05:00 PM', done: false, reminder: true }
+    ];
+
+    try {
+      const stateRaw = localStorage.getItem(STORAGE_KEY);
+      if (stateRaw) {
+        const parsed = JSON.parse(stateRaw);
+        if (parsed.plan) document.getElementById('plan-pill-label').textContent = parsed.plan;
+      }
+      const tRaw = localStorage.getItem(TASKS_KEY);
+      if (tRaw) tasks = JSON.parse(tRaw);
+    } catch (e) {}
+
+    function saveTasks() {
+      try { localStorage.setItem(TASKS_KEY, JSON.stringify(tasks)); } catch (e) {}
+    }
+
+    function renderTasks() {
+      const list = document.getElementById('tasks-list');
+      list.innerHTML = '';
+      tasks.forEach((t, idx) => {
+        const row = document.createElement('article');
+        row.className = 'bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-md flex items-center justify-between gap-gutter-md';
+        row.innerHTML = `
+          <label class="flex items-center gap-gutter-md flex-1 min-w-0 cursor-pointer">
+            <input type="checkbox" ${t.done ? 'checked' : ''} onchange="toggleTask(${idx})" class="w-5 h-5 rounded-sm text-light-primary border-light-outline-variant focus:ring-light-primary shrink-0">
+            <div class="min-w-0">
+              <span class="font-headline text-title-md text-light-on-surface block ${t.done ? 'line-through opacity-60' : ''}">${t.title}</span>
+              <span class="font-body text-body-sm text-light-on-surface-variant block">${t.due}</span>
+            </div>
+          </label>
+          <span class="material-symbols-outlined text-[20px] ${t.reminder ? 'text-light-secondary' : 'text-light-outline'}" aria-hidden="true">${t.reminder ? 'notifications_active' : 'notifications_none'}</span>
+        `;
+        list.appendChild(row);
+      });
+    }
+
+    function addTask(e) {
+      e.preventDefault();
+      const input = document.getElementById('task-input');
+      const val = input.value.trim();
+      if (!val) return;
+      tasks.unshift({ id: 't_' + Date.now(), title: val, due: 'Reminder set · Today', done: false, reminder: true });
+      input.value = '';
+      saveTasks();
+      renderTasks();
+    }
+
+    function toggleTask(idx) {
+      tasks[idx].done = !tasks[idx].done;
+      saveTasks();
+      renderTasks();
+    }
+
+    function switchPlannerTab(tab) {
+      ['tasks', 'timetable', 'focus'].forEach((t) => {
+        const btn = document.querySelector(`button[data-tab="${t}"]`);
+        const panel = document.getElementById(`panel-${t}`);
+        if (t === tab) {
+          btn.setAttribute('aria-selected', 'true');
+          btn.className = 'py-gutter-sm px-gutter-xs rounded-sm bg-light-primary text-light-on-primary font-body text-label-sm text-center transition-colors duration-state-change';
+          panel.classList.remove('hidden');
+        } else {
+          btn.setAttribute('aria-selected', 'false');
+          btn.className = 'py-gutter-sm px-gutter-xs rounded-sm text-light-on-surface-variant font-body text-label-sm text-center transition-colors duration-state-change';
+          panel.classList.add('hidden');
+        }
+      });
+    }
+
+    let secondsLeft = 25 * 60;
+    let timerInterval = null;
+
+    function updateTimerDisplay() {
+      const m = String(Math.floor(secondsLeft / 60)).padStart(2, '0');
+      const s = String(secondsLeft % 60).padStart(2, '0');
+      document.getElementById('focus-timer').textContent = `${m}:${s}`;
+    }
+
+    function toggleFocusTimer() {
+      const btn = document.getElementById('focus-toggle-btn');
+      if (timerInterval) {
+        clearInterval(timerInterval);
+        timerInterval = null;
+        btn.textContent = 'Resume Focus';
+      } else {
+        btn.textContent = 'Pause Focus';
+        timerInterval = setInterval(() => {
+          if (secondsLeft > 0) {
+            secondsLeft--;
+            updateTimerDisplay();
+          } else {
+            clearInterval(timerInterval);
+            timerInterval = null;
+            btn.textContent = 'Completed!';
+          }
+        }, 1000);
+      }
+    }
+
+    function resetFocusTimer() {
+      if (timerInterval) { clearInterval(timerInterval); timerInterval = null; }
+      secondsLeft = 25 * 60;
+      updateTimerDisplay();
+      document.getElementById('focus-toggle-btn').textContent = 'Start Focus';
+    }
+
+    renderTasks();
+  function toggleSideMenu() {
+    document.getElementById('side-menu-drawer').classList.toggle('hidden');
+  }
+  </script>
+
+  <!-- Three-Line Side Menu Drawer -->
+  <div id="side-menu-drawer" class="hidden fixed inset-0 z-50 flex">
+    <div onclick="toggleSideMenu()" class="fixed inset-0 bg-light-on-surface/40"></div>
+    <aside class="relative z-10 w-72 max-w-[85vw] min-h-screen bg-light-surface-container-lowest border-r border-light-outline-variant p-gutter-lg flex flex-col justify-between gap-gutter-lg">
+      <div class="flex flex-col gap-gutter-lg">
+        <div class="flex items-center justify-between">
+          <div class="flex items-center gap-gutter-sm">
+            <div class="w-8 h-8 rounded-md bg-light-primary text-light-on-primary flex items-center justify-center">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">school</span>
+            </div>
+            <span class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">CampusMate AI</span>
+          </div>
+          <button type="button" onclick="toggleSideMenu()" aria-label="Close menu" class="w-9 h-9 rounded-full bg-light-surface-container-low text-light-on-surface flex items-center justify-center">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">close</span>
+          </button>
+        </div>
+
+        <nav aria-label="All features" class="flex flex-col gap-gutter-xs">
+          <a href="../home-dashboard/HomeDashboard.html" class="flex items-center gap-gutter-md px-gutter-md py-gutter-sm rounded-md text-light-on-surface hover:bg-primary-95 hover:text-light-primary font-body text-label-lg"><span class="material-symbols-outlined text-[20px]" aria-hidden="true">home</span><span>Home Dashboard</span></a>
+          <a href="../upload-notes/UploadNotes.html" class="flex items-center gap-gutter-md px-gutter-md py-gutter-sm rounded-md text-light-on-surface hover:bg-primary-95 hover:text-light-primary font-body text-label-lg"><span class="material-symbols-outlined text-[20px]" aria-hidden="true">upload_file</span><span>Upload &amp; AI Breakdown</span></a>
+          <a href="../ask-ai/AIChatExplanation.html" class="flex items-center gap-gutter-md px-gutter-md py-gutter-sm rounded-md text-light-on-surface hover:bg-secondary-95 hover:text-light-secondary font-body text-label-lg"><span class="material-symbols-outlined text-[20px]" aria-hidden="true">chat_bubble</span><span>AI Chat Explanation</span></a>
+          <a href="../subjects/SubjectLibrary.html" class="flex items-center gap-gutter-md px-gutter-md py-gutter-sm rounded-md text-light-on-surface hover:bg-primary-95 hover:text-light-primary font-body text-label-lg"><span class="material-symbols-outlined text-[20px]" aria-hidden="true">folder_special</span><span>Subject Vault &amp; PDFs</span></a>
+          <a href="../study-tools/AIStudyToolkit.html" class="flex items-center gap-gutter-md px-gutter-md py-gutter-sm rounded-md text-light-on-surface hover:bg-secondary-95 hover:text-light-secondary font-body text-label-lg"><span class="material-symbols-outlined text-[20px]" aria-hidden="true">auto_awesome</span><span>AI Study &amp; Exam Hub</span></a>
+          <a href="../planner/StudyPlanner.html" class="flex items-center gap-gutter-md px-gutter-md py-gutter-sm rounded-md text-light-on-surface hover:bg-primary-95 hover:text-light-primary font-body text-label-lg"><span class="material-symbols-outlined text-[20px]" aria-hidden="true">calendar_month</span><span>Planner &amp; Focus Mode</span></a>
+          <a href="../plans/PlansPremium.html" class="flex items-center gap-gutter-md px-gutter-md py-gutter-sm rounded-md text-light-on-surface hover:bg-secondary-95 hover:text-light-secondary font-body text-label-lg"><span class="material-symbols-outlined text-[20px]" aria-hidden="true">workspace_premium</span><span>Plans &amp; Pro Pass</span></a>
+        </nav>
+      </div>
+
+      <div class="pt-gutter-md border-t border-light-outline-variant flex flex-col gap-gutter-xs">
+        <a href="../auth/SignInSignUp.html" class="flex items-center gap-gutter-md px-gutter-md py-gutter-sm rounded-md text-light-on-surface-variant hover:text-light-primary font-body text-label-md"><span class="material-symbols-outlined text-[18px]" aria-hidden="true">person</span><span>Student Account</span></a>
+        <a href="../owner-auth/OwnerSignIn.html" class="flex items-center gap-gutter-md px-gutter-md py-gutter-sm rounded-md text-light-on-surface-variant hover:text-light-secondary font-body text-label-md"><span class="material-symbols-outlined text-[18px]" aria-hidden="true">admin_panel_settings</span><span>Owner Console</span></a>
+      </div>
+    </aside>
+  </div>
+
+
+</body></html>

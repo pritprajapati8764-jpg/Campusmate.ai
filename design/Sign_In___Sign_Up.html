@@ -1,0 +1,384 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sign In &amp; Sign Up — CampusMate AI</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="e2d7ec1c20c99b35===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'success': '#15803D',
+        'on-success': '#FFFFFF',
+        'success-container': '#DCFCE7',
+        'on-success-container': '#14532D',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FEF3C7',
+        'on-warning-container': '#78350F',
+        'primary-90': '#DBE1FF',
+        'primary-95': '#EEF0FF',
+        'secondary-90': '#EADDFF',
+        'secondary-95': '#F7EDFF',
+        'light-primary': '#004AC6',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#2563EB',
+        'light-on-primary-container': '#FFFFFF',
+        'light-secondary': '#712AE2',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#8A4CFC',
+        'light-on-secondary-container': '#FFFFFF',
+        'light-tertiary': '#943700',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#BC4800',
+        'light-on-tertiary-container': '#FFEDE6',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FAF8FF',
+        'light-on-background': '#191B23',
+        'light-surface': '#FAF8FF',
+        'light-surface-dim': '#D9D9E5',
+        'light-surface-bright': '#FAF8FF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F3F3FE',
+        'light-surface-container': '#EDEDF9',
+        'light-surface-container-high': '#E7E7F3',
+        'light-surface-container-highest': '#E1E2ED',
+        'light-on-surface': '#191B23',
+        'light-surface-variant': '#DFE1F4',
+        'light-on-surface-variant': '#434655',
+        'light-outline': '#737686',
+        'light-outline-variant': '#C3C6D7',
+        'light-inverse-surface': '#2E3039',
+        'light-inverse-on-surface': '#F0F0FB',
+        'light-inverse-primary': '#B4C5FF',
+        'dark-primary': '#B4C5FF',
+        'dark-on-primary': '#002A78',
+        'dark-primary-container': '#2563EB',
+        'dark-on-primary-container': '#EEEFFF',
+        'dark-secondary': '#D2BBFF',
+        'dark-on-secondary': '#3F008E',
+        'dark-secondary-container': '#6001D1',
+        'dark-on-secondary-container': '#C9AEFF',
+        'dark-tertiary': '#FFB596',
+        'dark-on-tertiary': '#581E00',
+        'dark-tertiary-container': '#BC4800',
+        'dark-on-tertiary-container': '#FFEDE6',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#11131B',
+        'dark-on-background': '#E1E2ED',
+        'dark-surface': '#11131B',
+        'dark-surface-dim': '#11131B',
+        'dark-surface-bright': '#373942',
+        'dark-surface-container-lowest': '#0C0E16',
+        'dark-surface-container-low': '#191B23',
+        'dark-surface-container': '#1D1F27',
+        'dark-surface-container-high': '#282A32',
+        'dark-surface-container-highest': '#32343D',
+        'dark-on-surface': '#E1E2ED',
+        'dark-surface-variant': '#434655',
+        'dark-on-surface-variant': '#C3C6D7',
+        'dark-outline': '#8D90A0',
+        'dark-outline-variant': '#434655',
+        'dark-inverse-surface': '#E1E2ED',
+        'dark-inverse-on-surface': '#2E3039',
+        'dark-inverse-primary': '#0053DB',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '20px',
+        'section': '24px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Red Hat Text"', 'sans-serif'],
+        'headline': ['"Red Hat Text"', 'sans-serif'],
+        'title': ['"Red Hat Text"', 'sans-serif'],
+        'body': ['"Radio Canada Big"', 'sans-serif'],
+        'label': ['"Radio Canada Big"', 'sans-serif'],
+        'mono': ['"Fira Code"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['24px', { lineHeight: '30px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['20px', { lineHeight: '26px', letterSpacing: '-0.15px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '21px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '240ms',
+        'surface-exit': '160ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@500&amp;family=Radio+Canada+Big:wght@400;500;600;700&amp;family=Red+Hat+Text:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block; width: 1em; height: 1em; line-height: 1 !important;
+      box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle;
+    }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-screen max-w-[430px] mx-auto bg-light-surface px-page-margin py-section flex flex-col justify-center gap-section">
+
+    <!-- Brand Header -->
+    <header class="flex flex-col items-center text-center gap-gutter-sm">
+      <div class="w-12 h-12 rounded-lg bg-light-primary text-light-on-primary flex items-center justify-center">
+        <span class="material-symbols-outlined text-[26px]" aria-hidden="true">school</span>
+      </div>
+      <div>
+        <h1 class="font-headline text-headline-lg text-light-on-surface" data-design-text-token="headline-lg">CampusMate AI</h1>
+        <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Your Sem 1 engineering study buddy</p>
+      </div>
+    </header>
+
+    <!-- Persistent Session Card (Shown when already signed in) -->
+    <section id="session-active-card" class="hidden bg-light-surface-container-lowest border-2 border-light-primary rounded-lg p-gutter-lg flex flex-col gap-gutter-md">
+      <div class="flex items-center gap-gutter-md">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrABRH97e4_klNzvqxRSpSjFCb18LeBBVZC0mUrGlt-KLtZyLg2gPvNd2zu-AyEF4GyBzF0TZOuaEkSLYyyfvN1NJarDfHkfCi0wCThqLcRhIaFoG5eaKnoyrB_k-d2bNsKnJ-VaIEzvpjXz515dVjhSwBLn68T7yKR9q_KDJ3kvnk_V-qPAWcLnLNeruMJf3exNjegcjHdNzzXOmgPfLrmT_7XQy7DQIXG1BufBJC-gk_mDkRw" alt="Student profile" class="w-12 h-12 rounded-full object-cover border border-light-outline-variant shrink-0" data-stitch-original-src="00817094c4334e45===../../images/avatar_aarav.jpg">
+        <div class="min-w-0 flex-1">
+          <span class="font-body text-label-sm text-success block" data-design-text-token="label-sm">SIGNED IN ON THIS DEVICE</span>
+          <h2 id="session-user-name" class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">Aarav Sharma</h2>
+          <p id="session-user-branch" class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">B.Tech Sem 1 · CSE</p>
+        </div>
+      </div>
+
+      <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">
+        Your session is saved—you won&#39;t need to sign in again when opening CampusMate AI.
+      </p>
+
+      <div class="flex flex-col gap-gutter-sm">
+        <a href="../home-dashboard/HomeDashboard.html" class="w-full min-h-[44px] px-gutter-xl py-gutter-md rounded-md bg-light-primary text-light-on-primary hover:bg-light-primary-container font-body text-label-lg flex items-center justify-center gap-gutter-xs transition-colors duration-state-change" data-design-text-token="label-lg">
+          <span>Continue to Dashboard</span>
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+        </a>
+        <button type="button" onclick="signOutUser()" class="w-full min-h-[44px] px-gutter-lg py-gutter-sm rounded-md bg-light-surface-container-low border border-light-outline-variant text-light-on-surface-variant hover:text-light-error font-body text-label-md transition-colors duration-state-change" data-design-text-token="label-md">Sign out &amp; switch account</button>
+      </div>
+    </section>
+
+    <!-- Auth Card (Sign In / Sign Up) -->
+    <main id="auth-card" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-lg flex flex-col gap-gutter-lg">
+
+      <!-- Mode Switcher Tabs -->
+      <div role="tablist" aria-label="Authentication Mode" class="grid grid-cols-2 gap-gutter-xs bg-light-surface-container-low p-gutter-xs rounded-md border border-light-outline-variant">
+        <button type="button" role="tab" aria-selected="true" id="tab-signin" onclick="switchAuthMode(&#39;signin&#39;)" class="py-gutter-sm px-gutter-md rounded-sm bg-light-primary text-light-on-primary font-body text-label-md text-center transition-colors duration-state-change" data-design-text-token="label-md">Sign In</button>
+        <button type="button" role="tab" aria-selected="false" id="tab-signup" onclick="switchAuthMode(&#39;signup&#39;)" class="py-gutter-sm px-gutter-md rounded-sm text-light-on-surface-variant font-body text-label-md text-center transition-colors duration-state-change" data-design-text-token="label-md">Sign Up</button>
+      </div>
+
+      <!-- Sign In Form -->
+      <form id="form-signin" onsubmit="handleSignIn(event)" class="flex flex-col gap-gutter-md">
+        <label class="flex flex-col gap-gutter-xs">
+          <span class="font-body text-label-md text-light-on-surface" data-design-text-token="label-md">Email or Phone</span>
+          <input id="signin-email" type="text" required placeholder="aarav.cse@college.edu.in" class="w-full min-h-[44px] px-gutter-md py-gutter-sm rounded-md bg-light-surface-container-low border border-light-outline-variant text-body-md text-light-on-surface placeholder:text-light-on-surface-variant focus:border-light-primary focus:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+        </label>
+
+        <label class="flex flex-col gap-gutter-xs">
+          <span class="font-body text-label-md text-light-on-surface" data-design-text-token="label-md">Password</span>
+          <div class="relative flex items-center">
+            <input id="signin-password" type="password" required placeholder="Enter your password" class="w-full min-h-[44px] pl-gutter-md pr-12 py-gutter-sm rounded-md bg-light-surface-container-low border border-light-outline-variant text-body-md text-light-on-surface placeholder:text-light-on-surface-variant focus:border-light-primary focus:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+            <button type="button" onclick="togglePassword(&#39;signin-password&#39;, this)" aria-label="Toggle password visibility" class="absolute right-2 w-9 h-9 rounded-full text-light-on-surface-variant hover:text-light-primary flex items-center justify-center">
+              <span class="material-symbols-outlined text-[20px]" aria-hidden="true">visibility</span>
+            </button>
+          </div>
+        </label>
+
+        <div class="flex items-center justify-between gap-gutter-sm">
+          <label class="flex items-center gap-gutter-sm cursor-pointer">
+            <input id="signin-remember" type="checkbox" checked class="w-4 h-4 rounded-sm text-light-primary border-light-outline-variant focus:ring-light-primary">
+            <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Keep me signed in</span>
+          </label>
+          <button type="button" onclick="showForgotHint()" class="font-body text-label-md text-light-primary" data-design-text-token="label-md">Forgot?</button>
+        </div>
+
+        <button type="submit" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="w-full min-h-[44px] px-gutter-xl py-gutter-md rounded-md bg-light-primary text-light-on-primary hover:bg-light-primary-container font-body text-label-lg transition-colors duration-state-change" data-design-text-token="label-lg">Sign In</button>
+      </form>
+
+      <!-- Sign Up Form -->
+      <form id="form-signup" onsubmit="handleSignUp(event)" class="hidden flex flex-col gap-gutter-md">
+        <label class="flex flex-col gap-gutter-xs">
+          <span class="font-body text-label-md text-light-on-surface" data-design-text-token="label-md">Full Name</span>
+          <input id="signup-name" type="text" required placeholder="e.g. Aarav Sharma" class="w-full min-h-[44px] px-gutter-md py-gutter-sm rounded-md bg-light-surface-container-low border border-light-outline-variant text-body-md text-light-on-surface placeholder:text-light-on-surface-variant focus:border-light-primary focus:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+        </label>
+
+        <label class="flex flex-col gap-gutter-xs">
+          <span class="font-body text-label-md text-light-on-surface" data-design-text-token="label-md">Branch &amp; Semester</span>
+          <input id="signup-branch" type="text" required value="B.Tech Sem 1 · CSE" class="w-full min-h-[44px] px-gutter-md py-gutter-sm rounded-md bg-light-surface-container-low border border-light-outline-variant text-body-md text-light-on-surface placeholder:text-light-on-surface-variant focus:border-light-primary focus:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+        </label>
+
+        <label class="flex flex-col gap-gutter-xs">
+          <span class="font-body text-label-md text-light-on-surface" data-design-text-token="label-md">College Email or Phone</span>
+          <input id="signup-email" type="text" required placeholder="you@college.edu.in" class="w-full min-h-[44px] px-gutter-md py-gutter-sm rounded-md bg-light-surface-container-low border border-light-outline-variant text-body-md text-light-on-surface placeholder:text-light-on-surface-variant focus:border-light-primary focus:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+        </label>
+
+        <label class="flex flex-col gap-gutter-xs">
+          <span class="font-body text-label-md text-light-on-surface" data-design-text-token="label-md">Create Password</span>
+          <div class="relative flex items-center">
+            <input id="signup-password" type="password" required placeholder="At least 6 characters" class="w-full min-h-[44px] pl-gutter-md pr-12 py-gutter-sm rounded-md bg-light-surface-container-low border border-light-outline-variant text-body-md text-light-on-surface placeholder:text-light-on-surface-variant focus:border-light-primary focus:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+            <button type="button" onclick="togglePassword(&#39;signup-password&#39;, this)" aria-label="Toggle password visibility" class="absolute right-2 w-9 h-9 rounded-full text-light-on-surface-variant hover:text-light-primary flex items-center justify-center">
+              <span class="material-symbols-outlined text-[20px]" aria-hidden="true">visibility</span>
+            </button>
+          </div>
+        </label>
+
+        <button type="submit" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="w-full min-h-[44px] px-gutter-xl py-gutter-md rounded-md bg-light-secondary text-light-on-secondary hover:bg-light-secondary-container font-body text-label-lg transition-colors duration-state-change" data-design-text-token="label-lg">Create Free Account</button>
+      </form>
+
+      <p id="auth-feedback" class="hidden font-body text-body-sm p-gutter-sm rounded-md" data-design-text-token="body-sm"></p>
+
+    </main>
+
+    <footer class="text-center">
+      <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">
+        Stay signed in automatically once verified on this device.
+      </p>
+    </footer>
+
+  </div>
+
+  <script>
+    const AUTH_KEY = 'campusmate_auth_v1';
+
+    function checkExistingSession() {
+      try {
+        const raw = localStorage.getItem(AUTH_KEY);
+        if (raw) {
+          const user = JSON.parse(raw);
+          if (user && user.signedIn) {
+            showActiveSession(user);
+            return;
+          }
+        }
+      } catch (e) {}
+      showAuthForms();
+    }
+
+    function showActiveSession(user) {
+      document.getElementById('session-user-name').textContent = user.name || 'Aarav Sharma';
+      document.getElementById('session-user-branch').textContent = user.branch || 'B.Tech Sem 1 · CSE';
+      document.getElementById('session-active-card').classList.remove('hidden');
+      document.getElementById('auth-card').classList.add('hidden');
+    }
+
+    function showAuthForms() {
+      document.getElementById('session-active-card').classList.add('hidden');
+      document.getElementById('auth-card').classList.remove('hidden');
+    }
+
+    function switchAuthMode(mode) {
+      const tabIn = document.getElementById('tab-signin');
+      const tabUp = document.getElementById('tab-signup');
+      const formIn = document.getElementById('form-signin');
+      const formUp = document.getElementById('form-signup');
+      document.getElementById('auth-feedback').classList.add('hidden');
+
+      if (mode === 'signup') {
+        tabUp.setAttribute('aria-selected', 'true');
+        tabIn.setAttribute('aria-selected', 'false');
+        tabUp.className = 'py-gutter-sm px-gutter-md rounded-sm bg-light-secondary text-light-on-secondary font-body text-label-md text-center transition-colors duration-state-change';
+        tabIn.className = 'py-gutter-sm px-gutter-md rounded-sm text-light-on-surface-variant font-body text-label-md text-center transition-colors duration-state-change';
+        formUp.classList.remove('hidden');
+        formIn.classList.add('hidden');
+      } else {
+        tabIn.setAttribute('aria-selected', 'true');
+        tabUp.setAttribute('aria-selected', 'false');
+        tabIn.className = 'py-gutter-sm px-gutter-md rounded-sm bg-light-primary text-light-on-primary font-body text-label-md text-center transition-colors duration-state-change';
+        tabUp.className = 'py-gutter-sm px-gutter-md rounded-sm text-light-on-surface-variant font-body text-label-md text-center transition-colors duration-state-change';
+        formIn.classList.remove('hidden');
+        formUp.classList.add('hidden');
+      }
+    }
+
+    function togglePassword(inputId, btn) {
+      const input = document.getElementById(inputId);
+      const icon = btn.querySelector('.material-symbols-outlined');
+      if (input.type === 'password') {
+        input.type = 'text';
+        icon.textContent = 'visibility_off';
+      } else {
+        input.type = 'password';
+        icon.textContent = 'visibility';
+      }
+    }
+
+    function handleSignIn(e) {
+      e.preventDefault();
+      const email = document.getElementById('signin-email').value.trim();
+      const user = {
+        signedIn: true,
+        name: email.split('@')[0].replace(/\./g, ' ').replace(/\b\w/g, (c) => c.toUpperCase()) || 'Aarav Sharma',
+        branch: 'B.Tech Sem 1 · CSE',
+        email
+      };
+      try { localStorage.setItem(AUTH_KEY, JSON.stringify(user)); } catch (err) {}
+      showActiveSession(user);
+    }
+
+    function handleSignUp(e) {
+      e.preventDefault();
+      const name = document.getElementById('signup-name').value.trim();
+      const branch = document.getElementById('signup-branch').value.trim();
+      const email = document.getElementById('signup-email').value.trim();
+      const user = { signedIn: true, name, branch, email };
+      try { localStorage.setItem(AUTH_KEY, JSON.stringify(user)); } catch (err) {}
+      showActiveSession(user);
+    }
+
+    function signOutUser() {
+      try { localStorage.removeItem(AUTH_KEY); } catch (err) {}
+      showAuthForms();
+    }
+
+    function showForgotHint() {
+      const fb = document.getElementById('auth-feedback');
+      fb.classList.remove('hidden');
+      fb.className = 'font-body text-body-sm p-gutter-sm rounded-md bg-primary-95 text-light-primary';
+      fb.textContent = 'Enter your college email above and we will send a quick one-tap login link.';
+    }
+
+    checkExistingSession();
+  </script>
+
+
+</body></html>
